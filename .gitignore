@@ -1,0 +1,5 @@
+node_modules/
+.work/
+.env
+digest.md
+data/runs/

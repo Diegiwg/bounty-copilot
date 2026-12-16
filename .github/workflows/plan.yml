@@ -1,0 +1,60 @@
+name: Plan an issue
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "GitHub issue URL or owner/repo#number"
+        required: true
+        type: string
+      model:
+        description: "Optional model override (defaults to OPENCODE_MODEL variable)"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: plan
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dev dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Install OpenCode CLI
+        run: bun install -g --trust @opencode/cli
+
+      - name: Write evaluation and plan in plans/
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENCODE_MODEL: ${{ inputs.model || vars.OPENCODE_MODEL || 'opencode/hy4-flash-free' }}
+          ISSUE: ${{ inputs.issue }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+        run: bun run plan "$ISSUE"
+
+      - name: Commit plan
+        run: |
+          git config user.name "bounty-copilot[bot]"
+          git config user.email "bounty-copilot[bot]@users.noreply.github.com"
+          git add plans data/plans.json
+          if [ -f BOUNTIES.md ]; then git add BOUNTIES.md digest.md; fi
+          if [ -f data/candidates.json ]; then git add data/candidates.json; fi
+          git diff --cached --quiet || git commit -m "docs: add issue plan"
+          git push

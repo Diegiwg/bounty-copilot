@@ -1,0 +1,97 @@
+name: Scan for issues
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # every day at 08:00 IST
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: "Comma-separated languages (optional, e.g. python,typescript)"
+        required: false
+        type: string
+      plan_top:
+        description: "How many top candidates to plan with OpenCode (needs OPENCODE_MODEL variable)"
+        required: false
+        default: "3"
+        type: string
+      open_digest_issue:
+        description: "Open a digest issue in this repository"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dev dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Scan GitHub for approachable issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LANGS: ${{ inputs.languages }}
+        run: bun run scan
+
+      - name: Install OpenCode CLI
+        run: bun install -g --trust @opencode/cli
+
+      - name: Generate implementation plans (read-only, in this repo)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENCODE_MODEL: ${{ vars.OPENCODE_MODEL || 'opencode/hy4-flash-free' }}
+          PLAN_TOP: ${{ inputs.plan_top || vars.PLAN_TOP || '3' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+        run: bun run plan --top "$PLAN_TOP"
+
+      - name: Commit feed and plans
+        run: |
+          git config user.name "bounty-copilot[bot]"
+          git config user.email "bounty-copilot[bot]@users.noreply.github.com"
+          git add BOUNTIES.md data/candidates.json
+          if [ -d plans ]; then git add plans; fi
+          if [ -f data/plans.json ]; then git add data/plans.json; fi
+          git diff --cached --quiet || git commit -m "chore: refresh issue feed and plans"
+          git push
+
+      - name: Upload scan artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-output
+          path: |
+            BOUNTIES.md
+            digest.md
+            data/candidates.json
+            data/plans.json
+            plans/
+          if-no-files-found: ignore
+
+      - name: Open digest issue
+        if: ${{ github.event_name == 'schedule' || inputs.open_digest_issue }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Issue digest $(date -u +%F)" \
+            --body-file digest.md \
+            --assignee "${{ github.repository_owner }}"

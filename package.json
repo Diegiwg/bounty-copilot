@@ -1,0 +1,21 @@
+{
+  "name": "bounty-copilot",
+  "version": "0.1.0",
+  "description": "Find approachable open-source issues, rank them, and write implementation plans with OpenCode headless — without touching other people's repos.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "bounty-copilot": "./src/cli.ts"
+  },
+  "scripts": {
+    "scan": "bun run src/cli.ts scan",
+    "plan": "bun run src/cli.ts plan",
+    "doctor": "bun run src/cli.ts doctor",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.2"
+  }
+}

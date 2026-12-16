@@ -1,0 +1,401 @@
+{
+  "generatedAt": "2026-12-16T12:57:56.798Z",
+  "goodFirst": [
+    {
+      "url": "https://github.com/lingdojo/kana-dojo/issues/35538",
+      "number": 35538,
+      "repo": "lingdojo/kana-dojo",
+      "title": "[good first issue, hacktoberfest] 🍤 Add new Japanese Idiom 107 (good-first-issue)",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "hacktoberfest",
+        "community",
+        "low hanging fruit",
+        "up-for-grabs",
+        "first-timers-only",
+        "good-first-issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-14T20:35:51Z",
+      "amountUsd": null,
+      "trust": 85.3,
+      "solvability": 90,
+      "score": 175.3,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "4,001 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license AGPL-3.0",
+        "beginner-friendly label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 1,
+        "bodyLength": 2476
+      },
+      "repoMeta": {
+        "stars": 4001,
+        "ageDays": 569,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/lingdojo/kana-dojo/issues/35539",
+      "number": 35539,
+      "repo": "lingdojo/kana-dojo",
+      "title": "[good first issue, hacktoberfest] 🥟 Add new False Friend Pair 433 (good-first-issue)",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "hacktoberfest",
+        "community",
+        "low hanging fruit",
+        "up-for-grabs",
+        "first-timers-only",
+        "good-first-issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-14T21:11:03Z",
+      "amountUsd": null,
+      "trust": 85.3,
+      "solvability": 90,
+      "score": 175.3,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "4,001 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license AGPL-3.0",
+        "beginner-friendly label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 1,
+        "bodyLength": 2565
+      },
+      "repoMeta": {
+        "stars": 4001,
+        "ageDays": 569,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/lingdojo/kana-dojo/issues/35540",
+      "number": 35540,
+      "repo": "lingdojo/kana-dojo",
+      "title": "[good first issue, hacktoberfest] 🍡 Add new Etiquette Tip 411 (good-first-issue)",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "hacktoberfest",
+        "community",
+        "low hanging fruit",
+        "up-for-grabs",
+        "first-timers-only",
+        "good-first-issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-14T21:51:03Z",
+      "amountUsd": null,
+      "trust": 85.3,
+      "solvability": 90,
+      "score": 175.3,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "4,001 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license AGPL-3.0",
+        "beginner-friendly label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 1,
+        "bodyLength": 2514
+      },
+      "repoMeta": {
+        "stars": 4001,
+        "ageDays": 569,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/caprover/caprover/issues/2129",
+      "number": 2129,
+      "repo": "caprover/caprover",
+      "title": "Colored Logs",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "good-first-issue"
+      ],
+      "comments": 3,
+      "updatedAt": "2026-12-16T11:21:44Z",
+      "amountUsd": null,
+      "trust": 90.7,
+      "solvability": 0,
+      "score": 90.7,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "15,214 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "beginner-friendly label",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "claim: JonasMouret on 2026-12-15: Hi! I'd like to work on this one. Both `AppLogsView` and `BuildLogsView` currently strip ANSI codes and render logs in an `Input.TextArea`,…",
+        "open PR: https://github.com/caprover/caprover-frontend/pull/292"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "JonasMouret on 2026-12-15: Hi! I'd like to work on this one. Both `AppLogsView` and `BuildLogsView` currently strip ANSI codes and render logs in an `Input.TextArea`,…",
+        "linkedOpenPr": "https://github.com/caprover/caprover-frontend/pull/292",
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 497
+      },
+      "repoMeta": {
+        "stars": 15214,
+        "ageDays": 3339,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    }
+  ],
+  "bounties": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/117454",
+      "number": 117454,
+      "repo": "anthropics/claude-code",
+      "title": "[Bug] Refuses help enabling SSH/root access on user-owned modem/router",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "bug",
+        "platform:linux",
+        "area:model"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-15T13:15:10Z",
+      "amountUsd": null,
+      "trust": 80.7,
+      "solvability": 54,
+      "score": 134.7,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "159,451 stars",
+        "pushed 0d ago",
+        "bug label",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 254
+      },
+      "repoMeta": {
+        "stars": 159451,
+        "ageDays": 661,
+        "pushDays": 0,
+        "hasContributing": false,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/jhipster/generator-jhipster/issues/36520",
+      "number": 36520,
+      "repo": "jhipster/generator-jhipster",
+      "title": "Review the client reserved words: entity names that clash with the generated code are accepted",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "area: triage",
+        "theme: undefined"
+      ],
+      "comments": 5,
+      "updatedAt": "2026-12-15T15:57:22Z",
+      "amountUsd": null,
+      "trust": 92.7,
+      "solvability": 41,
+      "score": 133.7,
+      "solveReady": false,
+      "blockers": [],
+      "reasons": [
+        "22,472 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license Apache-2.0"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 4542
+      },
+      "repoMeta": {
+        "stars": 22472,
+        "ageDays": 4803,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/runbox/runbox7/issues/1766",
+      "number": 1766,
+      "repo": "runbox/runbox7",
+      "title": "#Mail Notifications about new messages appear randomly on mobile devices",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "bug",
+        "P2-high"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-15T19:03:17Z",
+      "amountUsd": null,
+      "trust": 29.5,
+      "solvability": 66,
+      "score": 95.5,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "132 stars",
+        "CONTRIBUTING.md present",
+        "pushed 6d ago",
+        "bug label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 580
+      },
+      "repoMeta": {
+        "stars": 132,
+        "ageDays": 2927,
+        "pushDays": 6,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/x402-foundation/x402/issues/2833",
+      "number": 2833,
+      "repo": "x402-foundation/x402",
+      "title": "Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 responses)",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [],
+      "comments": 174,
+      "updatedAt": "2026-12-16T11:09:31Z",
+      "amountUsd": null,
+      "trust": 92.7,
+      "solvability": 0,
+      "score": 92.7,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "6,873 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license Apache-2.0",
+        "body has reproduction/clarity signals",
+        "174 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "claim: NSPG13 on 2026-07-16: We operate the complementary “async outcome” case and published [Agent Bounties x402 semantics and vectors](https://nspg13.github.io/agent-…",
+        "open PR: https://github.com/x402-foundation/x402/pull/2853"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "NSPG13 on 2026-07-16: We operate the complementary “async outcome” case and published [Agent Bounties x402 semantics and vectors](https://nspg13.github.io/agent-…",
+        "linkedOpenPr": "https://github.com/x402-foundation/x402/pull/2853",
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 4060
+      },
+      "repoMeta": {
+        "stars": 6873,
+        "ageDays": 663,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    }
+  ]
+}
