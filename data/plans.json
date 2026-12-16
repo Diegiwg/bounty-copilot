@@ -1,0 +1,20 @@
+[
+  {
+    "path": "plans/lingdojo-kana-dojo-35621.md",
+    "title": "[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 684 (good-first-issue)",
+    "repo": "lingdojo/kana-dojo",
+    "number": 35621,
+    "kind": "good-first",
+    "model": "opencode/hy4-flash-free",
+    "generatedAt": "2026-12-16T13:16:54.255Z"
+  },
+  {
+    "path": "plans/dsx-ai-factory-workload-map-853.md",
+    "title": "fix(e2e): Fail recording runs when no flow matches the requested filters",
+    "repo": "dsx-ai-factory/workload-map",
+    "number": 853,
+    "kind": "good-first",
+    "model": "opencode/hy4-flash-free",
+    "generatedAt": "2026-12-16T13:16:54.255Z"
+  }
+]

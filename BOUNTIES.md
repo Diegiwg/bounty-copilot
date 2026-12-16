@@ -10,8 +10,8 @@ Active, established repos; unassigned; low competition.
 
 | # | Repo | Issue | Lang | Stars | Comments | Solvability | Status | Plan | Updated |
 |---|------|-------|------|-------|----------|-------------|--------|------|---------|
-| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 684 (go…](https://github.com/lingdojo/kana-dojo/issues/35621) | TypeScript | 4,001 | 1 | 90 | ready | - | 2026-12-16 |
-| 2 | dsx-ai-factory/workload-map | [fix(e2e): Fail recording runs when no flow matches the requested filt…](https://github.com/dsx-ai-factory/workload-map/issues/853) | Go | 103 | 0 | 100 | ready | - | 2026-12-16 |
+| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 684 (go…](https://github.com/lingdojo/kana-dojo/issues/35621) | TypeScript | 4,001 | 1 | 90 | ready | [plan](plans/lingdojo-kana-dojo-35621.md) | 2026-12-16 |
+| 2 | dsx-ai-factory/workload-map | [fix(e2e): Fail recording runs when no flow matches the requested filt…](https://github.com/dsx-ai-factory/workload-map/issues/853) | Go | 103 | 0 | 100 | ready | [plan](plans/dsx-ai-factory-workload-map-853.md) | 2026-12-16 |
 | 3 | dsx-ai-factory/workload-map | [fix(sdk): Reject a workload of the wrong kind in karta-verify](https://github.com/dsx-ai-factory/workload-map/issues/854) | Go | 103 | 0 | 100 | ready | - | 2026-12-16 |
 | 4 | dsx-ai-factory/workload-map | [fix(sdk): Reject duplicate component instance IDs](https://github.com/dsx-ai-factory/workload-map/issues/841) | Go | 103 | 0 | 99 | ready | - | 2026-12-16 |
 | 5 | open-telemetry/opentelemetry-lambda | [Run rubocop on ruby code](https://github.com/open-telemetry/opentelemetry-lambda/issues/2893) | Go | 430 | 0 | 75 | ready | - | 2026-12-16 |

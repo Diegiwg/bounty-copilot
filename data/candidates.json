@@ -52,7 +52,11 @@
         "hasContributing": true,
         "license": "AGPL-3.0"
       },
-      "plan": null
+      "plan": {
+        "path": "plans/lingdojo-kana-dojo-35621.md",
+        "generatedAt": "2026-12-16T13:16:54.255Z",
+        "model": "opencode/hy4-flash-free"
+      }
     },
     {
       "url": "https://github.com/dsx-ai-factory/workload-map/issues/853",
@@ -103,7 +107,11 @@
         "hasContributing": true,
         "license": "Apache-2.0"
       },
-      "plan": null
+      "plan": {
+        "path": "plans/dsx-ai-factory-workload-map-853.md",
+        "generatedAt": "2026-12-16T13:16:54.255Z",
+        "model": "opencode/hy4-flash-free"
+      }
     },
     {
       "url": "https://github.com/dsx-ai-factory/workload-map/issues/854",
