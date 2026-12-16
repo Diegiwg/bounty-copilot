@@ -181,6 +181,13 @@ export async function runPlan(
 
   const scanOutput = await readJsonFile<ScanOutput>(candidatesPath);
   const scanData = looksLikeScanOutput(scanOutput) ? scanOutput : null;
+  const previousIndex = (await readJsonFile<PlanIndexEntry[]>(plansIndexPath)) ?? [];
+  const plannedKeys = new Set<string>();
+  for (const entry of previousIndex) {
+    if (entry && typeof entry.repo === "string" && typeof entry.number === "number") {
+      plannedKeys.add(`${entry.repo.toLowerCase()}#${entry.number}`);
+    }
+  }
 
   const results: PlanRunResult[] = [];
   const toPlan: Array<{ repo: string; number: number; hint?: { kind: Candidate["kind"]; amountUsd: number | null }; title?: string }> = [];
@@ -216,7 +223,8 @@ export async function runPlan(
       [...scanData.goodFirst, ...scanData.bounties].filter((candidate) => candidate.solveReady),
     );
     for (const candidate of all) {
-      if (!options.force && candidate.plan) continue;
+      const key = `${candidate.repo.toLowerCase()}#${candidate.number}`;
+      if (!options.force && (candidate.plan || plannedKeys.has(key))) continue;
       toPlan.push({
         repo: candidate.repo,
         number: candidate.number,
@@ -231,7 +239,6 @@ export async function runPlan(
     }
   }
 
-  const previousIndex = (await readJsonFile<PlanIndexEntry[]>(plansIndexPath)) ?? [];
   const indexByPath = new Map<string, PlanIndexEntry>();
   for (const entry of previousIndex) {
     if (entry && typeof entry.path === "string") indexByPath.set(entry.path, entry);
@@ -401,7 +408,7 @@ export async function runPlan(
         durationMs: Date.now() - started,
         error: errorMessage(error),
       });
-      if (!input) break;
+      // Per-issue failures (fetch/clone/etc.) shouldn't stop planning the next candidate.
     } finally {
       if (workspace && !config.keepWorkspace) await deleteDirectoryIfExists(workspace);
       else if (workspace) log(`Kept workspace at ${workspace}`);

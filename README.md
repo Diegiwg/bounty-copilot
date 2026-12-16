@@ -19,7 +19,8 @@ GitHub Search API ──▶ trust + solvability ranking ──▶ BOUNTIES.md / 
 - **Daily scan** of `good first issue`, `help wanted`, `good-first-issue`, and bounty-labelled issues.
 - **Explainable ranking**: trust score (stars, activity, CONTRIBUTING, license) + solvability score (labels, reproduction signals, freshness, competition, bounty amount).
 - **Blocker detection** before you waste time: already assigned, claimed in comments (`/attempt`, "I'd like to work on this", ...), linked open PR, inactive/archived/fork repo, suspicious bounty flood, and repo policies that appear to ban AI-generated contributions.
-- **Read-only plans with OpenCode headless**: clones the target repo into `.work/`, runs `opencode run --agent plan` (no edits, no tests executed, no network tools), and writes a structured plan under `plans/`.
+- **Read-only plans with OpenCode headless (best-effort bonus)**: clones the target repo into `.work/`, runs `opencode run --agent plan` (no edits, no tests executed, no network tools), and writes a structured plan under `plans/`. If planning fails (model outage, timeout, clone error), the scan still commits the feed and opens the digest issue with all issue links.
+- **No duplicate plans**: planned issues are tracked in `data/plans.json` and skipped by top-N planning on later runs (use `--force` to re-plan explicitly).
 - **Zero runtime npm dependencies**: Bun built-ins plus `git` and `opencode`. Everything in this repo is Bun + TypeScript.
 - **No PAT required in Actions**: the workflow only writes to this repository using the default `GITHUB_TOKEN`; target repositories are only read/cloned. GitHub tokens are stripped from the OpenCode child process.
 - **Human in the loop by design**: the bot never claims issues, never opens PRs, and never touches other repos.
@@ -126,7 +127,9 @@ When you find an issue you like, follow the "If you decide to solve it yourself"
 
 The repo ships with two workflows:
 
-- **`scan.yml`** — runs daily at 08:00 IST or manually. Scans issues, optionally plans the top N with OpenCode, commits `BOUNTIES.md`, `data/candidates.json`, `plans/`, `data/plans.json`, and opens a digest issue in **this** repo.
+- **`scan.yml`** — runs daily at 08:00 IST or manually. Has two jobs:
+  1. `scan` (always runs): scans issues, commits `BOUNTIES.md` + `data/candidates.json`, uploads artifacts, and opens a digest issue with all issue links in **this** repo.
+  2. `plan` (bonus, best-effort, `continue-on-error`): only runs when `plan_top` is not `0`; installs OpenCode, plans the top N unplanned candidates, and commits `plans/` + `data/plans.json` (and the updated feed links). If the model is down, times out, or a clone fails, the scan job and digest issue are already done and still succeed.
 - **`plan.yml`** — manual `workflow_dispatch` to plan a single issue URL on demand and commit its plan here.
 
 Setup:

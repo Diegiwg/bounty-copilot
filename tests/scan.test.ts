@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { mkdtempSync, readFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { loadConfig } from "../src/config.ts";
@@ -121,6 +121,21 @@ describe("runScan", () => {
     };
 
     const outDir = mkdtempSync(path.join(tmpdir(), "bc-scan-"));
+    mkdirSync(path.join(outDir, "data"), { recursive: true });
+    writeFileSync(
+      path.join(outDir, "data", "plans.json"),
+      JSON.stringify([
+        {
+          path: "plans/acme-widget-1.md",
+          title: "Fix crash on empty input",
+          repo: "acme/widget",
+          number: 1,
+          kind: "good-first",
+          model: "opencode/hy4-flash-free",
+          generatedAt: "2026-12-15T00:00:00.000Z",
+        },
+      ]),
+    );
     const config = loadConfig({
       DATA_DIR: "data",
       SEARCH_DELAY_MS: "0",
@@ -139,6 +154,7 @@ describe("runScan", () => {
     const clean = result.goodFirst.find((row) => row.url.endsWith("/issues/1"));
     expect(clean?.solveReady).toBe(true);
     expect(clean?.blockers).toEqual([]);
+    expect(clean?.plan?.path).toBe("plans/acme-widget-1.md");
 
     const claimed = result.goodFirst.find((row) => row.url.endsWith("/issues/3"));
     expect(claimed?.solveReady).toBe(false);
@@ -162,6 +178,7 @@ describe("runScan", () => {
     expect(feed).toContain("blocked: claimed-in-comments");
     expect(feed).toContain("blocked: ai-policy-detected");
     expect(feed).toContain("$100");
+    expect(feed).toContain("[plan](plans/acme-widget-1.md)");
     const digest = readFileSync(result.files.digest, "utf8");
     expect(digest).toContain("acme/widget");
   });

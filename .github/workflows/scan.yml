@@ -10,7 +10,7 @@ on:
         required: false
         type: string
       plan_top:
-        description: "How many top candidates to plan with OpenCode (needs OPENCODE_MODEL variable)"
+        description: "How many top candidates to plan with OpenCode (bonus, best-effort)"
         required: false
         default: "3"
         type: string
@@ -25,7 +25,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: scan
+  group: bounty-copilot
   cancel-in-progress: false
 
 jobs:
@@ -49,6 +49,58 @@ jobs:
           LANGS: ${{ inputs.languages }}
         run: bun run scan
 
+      - name: Commit feed
+        run: |
+          git config user.name "bounty-copilot[bot]"
+          git config user.email "bounty-copilot[bot]@users.noreply.github.com"
+          git add BOUNTIES.md data/candidates.json
+          git diff --cached --quiet || git commit -m "chore: refresh issue feed"
+          git push
+
+      - name: Upload scan artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-output
+          path: |
+            BOUNTIES.md
+            digest.md
+            data/candidates.json
+          if-no-files-found: ignore
+
+      - name: Open digest issue (with issue links)
+        if: ${{ github.event_name == 'schedule' || inputs.open_digest_issue }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Issue digest $(date -u +%F)" \
+            --body-file digest.md \
+            --assignee "${{ github.repository_owner }}"
+
+  plan:
+    needs: scan
+    if: ${{ !cancelled() && needs.scan.result == 'success' && inputs.plan_top != '0' }}
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Sync with latest main
+        run: |
+          git fetch origin main
+          git checkout -B main origin/main
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dev dependencies
+        run: bun install --frozen-lockfile
+
       - name: Install OpenCode CLI
         run: bun install -g --trust @opencode/cli
 
@@ -64,34 +116,23 @@ jobs:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
         run: bun run plan --top "$PLAN_TOP"
 
-      - name: Commit feed and plans
+      - name: Commit plans
         run: |
           git config user.name "bounty-copilot[bot]"
           git config user.email "bounty-copilot[bot]@users.noreply.github.com"
           git add BOUNTIES.md data/candidates.json
           if [ -d plans ]; then git add plans; fi
           if [ -f data/plans.json ]; then git add data/plans.json; fi
-          git diff --cached --quiet || git commit -m "chore: refresh issue feed and plans"
+          git diff --cached --quiet || git commit -m "docs: add issue plans"
           git push
 
-      - name: Upload scan artifacts
+      - name: Upload plan artifacts
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
-          name: scan-output
+          name: plan-output
           path: |
-            BOUNTIES.md
-            digest.md
-            data/candidates.json
-            data/plans.json
             plans/
+            data/plans.json
+            data/runs/
           if-no-files-found: ignore
-
-      - name: Open digest issue
-        if: ${{ github.event_name == 'schedule' || inputs.open_digest_issue }}
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh issue create \
-            --title "Issue digest $(date -u +%F)" \
-            --body-file digest.md \
-            --assignee "${{ github.repository_owner }}"

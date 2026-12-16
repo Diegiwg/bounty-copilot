@@ -1,4 +1,4 @@
-import { mkdir } from "node:fs/promises";
+import { mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import type { Config } from "./config.ts";
 import { evaluateIssue } from "./evaluate.ts";
@@ -200,6 +200,27 @@ export interface ScanDeps {
   log?: (message: string) => void;
 }
 
+async function loadExistingPlans(filePath: string): Promise<Map<string, NonNullable<Candidate["plan"]>>> {
+  const plans = new Map<string, NonNullable<Candidate["plan"]>>();
+  try {
+    const raw = JSON.parse(await readFile(filePath, "utf8")) as unknown;
+    if (!Array.isArray(raw)) return plans;
+    for (const entry of raw) {
+      if (!entry || typeof entry !== "object") continue;
+      const item = entry as { path?: unknown; repo?: unknown; number?: unknown; generatedAt?: unknown; model?: unknown };
+      if (typeof item.path !== "string" || typeof item.repo !== "string" || typeof item.number !== "number") continue;
+      plans.set(`${item.repo.toLowerCase()}#${item.number}`, {
+        path: item.path,
+        generatedAt: typeof item.generatedAt === "string" ? item.generatedAt : "",
+        model: typeof item.model === "string" ? item.model : "",
+      });
+    }
+  } catch {
+    // No previous plan index yet.
+  }
+  return plans;
+}
+
 export async function runScan(config: Config, deps: ScanDeps = {}): Promise<ScanResult> {
   const client = deps.client ?? new GitHubClient({
     token: config.githubToken,
@@ -211,9 +232,19 @@ export async function runScan(config: Config, deps: ScanDeps = {}): Promise<Scan
   const log = deps.log ?? (() => {});
 
   const goodFirst = await finalizeKind(client, config, "good-first", now, log);
-  const bounties = config.maxBounties > 0
+  const rawBounties = config.maxBounties > 0
     ? await finalizeKind(client, config, "bounty", now, log)
     : [];
+  const goodFirstUrls = new Set(goodFirst.map((candidate) => candidate.url));
+  const bounties = rawBounties.filter((candidate) => !goodFirstUrls.has(candidate.url));
+
+  const existingPlans = await loadExistingPlans(path.join(outDir, config.dataDir, "plans.json"));
+  if (existingPlans.size > 0) {
+    for (const candidate of [...goodFirst, ...bounties]) {
+      const existing = existingPlans.get(`${candidate.repo.toLowerCase()}#${candidate.number}`);
+      if (existing) candidate.plan = existing;
+    }
+  }
 
   const output: ScanOutput = {
     generatedAt: now.toISOString(),

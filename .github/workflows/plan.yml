@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: plan
+  group: bounty-copilot
   cancel-in-progress: false
 
 jobs:

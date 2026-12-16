@@ -212,6 +212,60 @@ describe("runPlan", () => {
     expect(existsSync(path.join(outDir, "data/candidates.json"))).toBe(false);
   });
 
+  test("skips already planned issues from data/plans.json even when scan reset candidate.plan", async () => {
+    const outDir = mkdtempSync(path.join(tmpdir(), "bc-plan-dedupe-"));
+    const binDir = mkdtempSync(path.join(tmpdir(), "bc-plan-bin-"));
+    const fakeBin = makeFakeOpencode(binDir, OK_OUTPUT);
+    const config = loadConfig({
+      DATA_DIR: "data",
+      WORK_DIR: "work",
+      OPENCODE_MODEL: "test/model",
+      OPENCODE_BIN: fakeBin,
+      PLAN_TIMEOUT_MINUTES: "1",
+    });
+    writeCandidates(outDir, {
+      generatedAt: NOW.toISOString(),
+      goodFirst: [
+        makeCandidate(),
+        makeCandidate({
+          url: "https://github.com/acme/widget/issues/2",
+          number: 2,
+          title: "Second issue",
+        }),
+      ],
+      bounties: [],
+    });
+    writeFileSync(
+      path.join(outDir, "data", "plans.json"),
+      JSON.stringify([
+        {
+          path: "plans/acme-widget-1.md",
+          title: "Fix crash on empty input",
+          repo: "acme/widget",
+          number: 1,
+          kind: "good-first",
+          model: "test/model",
+          generatedAt: NOW.toISOString(),
+        },
+      ]),
+    );
+    const result = await runPlan(null, config, {
+      top: 1,
+      outDir,
+      now: NOW,
+      client: makeClient(),
+      log: () => {},
+      cloneRepo: async (_repo, _branch, workspace) => {
+        mkdirSync(workspace, { recursive: true });
+      },
+    });
+    expect(result.planned).toBe(1);
+    expect(result.results[0]?.number).toBe(2);
+    expect(result.results[0]?.planPath).toBe("plans/acme-widget-2.md");
+    expect(existsSync(path.join(outDir, "plans/acme-widget-2.md"))).toBe(true);
+    expect(existsSync(path.join(outDir, "plans/acme-widget-1.md"))).toBe(false);
+  });
+
   test("skips candidates that became blocked (e.g. open PR) without invoking opencode", async () => {
     const outDir = mkdtempSync(path.join(tmpdir(), "bc-plan-skip-"));
     const binDir = mkdtempSync(path.join(tmpdir(), "bc-plan-bin-"));
