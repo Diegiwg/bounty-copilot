@@ -1,11 +1,60 @@
 {
-  "generatedAt": "2026-12-16T13:14:17.335Z",
+  "generatedAt": "2026-12-17T08:41:01.938Z",
   "goodFirst": [
     {
-      "url": "https://github.com/lingdojo/kana-dojo/issues/35621",
-      "number": 35621,
+      "url": "https://github.com/nextcloud/server/issues/67307",
+      "number": 67307,
+      "repo": "nextcloud/server",
+      "title": "[Bug]: Group list search for group admins treats the query as a regular expression",
+      "kind": "good-first",
+      "language": "PHP",
+      "labels": [
+        "bug",
+        "good first issue",
+        "1. to develop",
+        "feature: users and groups"
+      ],
+      "comments": 3,
+      "updatedAt": "2026-12-17T08:34:46Z",
+      "amountUsd": null,
+      "trust": 92.7,
+      "solvability": 91,
+      "score": 183.7,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "37,879 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license AGPL-3.0",
+        "beginner-friendly label",
+        "bug label",
+        "body has reproduction/clarity signals"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 1263
+      },
+      "repoMeta": {
+        "stars": 37879,
+        "ageDays": 3850,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/lingdojo/kana-dojo/issues/35667",
+      "number": 35667,
       "repo": "lingdojo/kana-dojo",
-      "title": "[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 684 (good-first-issue)",
+      "title": "[good first issue, hacktoberfest] 🧧 Add new Etiquette Tip 744 (good-first-issue)",
       "kind": "good-first",
       "language": "TypeScript",
       "labels": [
@@ -19,7 +68,7 @@
         "good-first-issue"
       ],
       "comments": 1,
-      "updatedAt": "2026-12-16T13:01:38Z",
+      "updatedAt": "2026-12-17T08:01:36Z",
       "amountUsd": null,
       "trust": 85.3,
       "solvability": 90,
@@ -27,7 +76,7 @@
       "solveReady": true,
       "blockers": [],
       "reasons": [
-        "4,001 stars",
+        "4,010 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "license AGPL-3.0",
@@ -43,203 +92,48 @@
         "hasRepro": true,
         "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 2607
+        "bodyLength": 2480
       },
       "repoMeta": {
-        "stars": 4001,
+        "stars": 4010,
         "ageDays": 569,
         "pushDays": 0,
         "hasContributing": true,
         "license": "AGPL-3.0"
       },
-      "plan": {
-        "path": "plans/lingdojo-kana-dojo-35621.md",
-        "generatedAt": "2026-12-16T13:16:54.255Z",
-        "model": "opencode/hy4-flash-free"
-      }
-    },
-    {
-      "url": "https://github.com/dsx-ai-factory/workload-map/issues/853",
-      "number": 853,
-      "repo": "dsx-ai-factory/workload-map",
-      "title": "fix(e2e): Fail recording runs when no flow matches the requested filters",
-      "kind": "good-first",
-      "language": "Go",
-      "labels": [
-        "bug",
-        "good first issue",
-        "area/tests",
-        "triage/accepted"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T13:09:47Z",
-      "amountUsd": null,
-      "trust": 32.1,
-      "solvability": 100,
-      "score": 132.1,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "103 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "beginner-friendly label",
-        "testing label",
-        "bug label",
-        "body has reproduction/clarity signals",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 1780
-      },
-      "repoMeta": {
-        "stars": 103,
-        "ageDays": 510,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
-      "plan": {
-        "path": "plans/dsx-ai-factory-workload-map-853.md",
-        "generatedAt": "2026-12-16T13:16:54.255Z",
-        "model": "opencode/hy4-flash-free"
-      }
-    },
-    {
-      "url": "https://github.com/dsx-ai-factory/workload-map/issues/854",
-      "number": 854,
-      "repo": "dsx-ai-factory/workload-map",
-      "title": "fix(sdk): Reject a workload of the wrong kind in karta-verify",
-      "kind": "good-first",
-      "language": "Go",
-      "labels": [
-        "bug",
-        "good first issue",
-        "area/tests",
-        "triage/accepted"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T13:09:47Z",
-      "amountUsd": null,
-      "trust": 32.1,
-      "solvability": 100,
-      "score": 132.1,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "103 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "beginner-friendly label",
-        "testing label",
-        "bug label",
-        "body has reproduction/clarity signals",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 1680
-      },
-      "repoMeta": {
-        "stars": 103,
-        "ageDays": 510,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
       "plan": null
     },
     {
-      "url": "https://github.com/dsx-ai-factory/workload-map/issues/841",
-      "number": 841,
-      "repo": "dsx-ai-factory/workload-map",
-      "title": "fix(sdk): Reject duplicate component instance IDs",
+      "url": "https://github.com/mxsm/rocketmq-rust/issues/14924",
+      "number": 14924,
+      "repo": "mxsm/rocketmq-rust",
+      "title": "[Doc📝] Correct the exact refresh boundary in DiskSpaceCache::get_or_refresh",
       "kind": "good-first",
-      "language": "Go",
+      "language": "Rust",
       "labels": [
-        "bug",
-        "good first issue",
-        "area/core",
-        "triage/accepted"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T13:09:39Z",
-      "amountUsd": null,
-      "trust": 32.1,
-      "solvability": 99,
-      "score": 131.1,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "103 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "beginner-friendly label",
-        "bug label",
-        "body has reproduction/clarity signals",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 1566
-      },
-      "repoMeta": {
-        "stars": 103,
-        "ageDays": 510,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/open-telemetry/opentelemetry-lambda/issues/2893",
-      "number": 2893,
-      "repo": "open-telemetry/opentelemetry-lambda",
-      "title": "Run rubocop on ruby code",
-      "kind": "good-first",
-      "language": "Go",
-      "labels": [
-        "good first issue",
+        "documentation📝",
         "help wanted",
-        "ruby"
+        "good first issue",
+        "rust",
+        "Difficulty level/Easy",
+        "rocketmq-store crate"
       ],
       "comments": 0,
-      "updatedAt": "2026-12-16T13:06:57Z",
+      "updatedAt": "2026-12-17T08:33:31Z",
       "amountUsd": null,
-      "trust": 42.7,
-      "solvability": 75,
-      "score": 117.7,
+      "trust": 61.7,
+      "solvability": 100,
+      "score": 161.7,
       "solveReady": true,
       "blockers": [],
       "reasons": [
-        "430 stars",
+        "1,574 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "license Apache-2.0",
         "beginner-friendly label",
+        "documentation/typo label",
+        "body has reproduction/clarity signals",
         "no comments yet"
       ],
       "signals": {
@@ -247,14 +141,14 @@
         "claimEvidence": null,
         "linkedOpenPr": null,
         "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
+        "hasRepro": true,
+        "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 333
+        "bodyLength": 2079
       },
       "repoMeta": {
-        "stars": 430,
-        "ageDays": 2199,
+        "stars": 1574,
+        "ageDays": 1099,
         "pushDays": 0,
         "hasContributing": true,
         "license": "Apache-2.0"
@@ -262,30 +156,140 @@
       "plan": null
     },
     {
-      "url": "https://github.com/open-telemetry/opentelemetry-lambda/issues/2894",
-      "number": 2894,
-      "repo": "open-telemetry/opentelemetry-lambda",
-      "title": "Test JavaScript code on all supported runtimes",
+      "url": "https://github.com/mxsm/rocketmq-rust/issues/14922",
+      "number": 14922,
+      "repo": "mxsm/rocketmq-rust",
+      "title": "[Doc📝] Explain how capping a RequestDeadline affects budget and budget_millis",
       "kind": "good-first",
-      "language": "Go",
+      "language": "Rust",
       "labels": [
-        "good first issue",
+        "documentation📝",
         "help wanted",
-        "javascript"
+        "good first issue",
+        "rust",
+        "Difficulty level/Easy"
+      ],
+      "comments": 0,
+      "updatedAt": "2026-12-17T08:33:28Z",
+      "amountUsd": null,
+      "trust": 61.7,
+      "solvability": 60,
+      "score": 121.7,
+      "solveReady": false,
+      "blockers": [
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "1,574 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license Apache-2.0",
+        "beginner-friendly label",
+        "documentation/typo label",
+        "body has reproduction/clarity signals",
+        "no comments yet",
+        "open PR already linked",
+        "open PR: https://github.com/mxsm/rocketmq-rust/pull/14927"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": "https://github.com/mxsm/rocketmq-rust/pull/14927",
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 2012
+      },
+      "repoMeta": {
+        "stars": 1574,
+        "ageDays": 1099,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/mxsm/rocketmq-rust/issues/14923",
+      "number": 14923,
+      "repo": "mxsm/rocketmq-rust",
+      "title": "[Doc📝] Explain why running transaction checks count toward check_request_hold_max",
+      "kind": "good-first",
+      "language": "Rust",
+      "labels": [
+        "documentation📝",
+        "help wanted",
+        "good first issue",
+        "rust",
+        "Difficulty level/Easy",
+        "rocketmq-client crate"
+      ],
+      "comments": 0,
+      "updatedAt": "2026-12-17T08:33:30Z",
+      "amountUsd": null,
+      "trust": 61.7,
+      "solvability": 60,
+      "score": 121.7,
+      "solveReady": false,
+      "blockers": [
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "1,574 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license Apache-2.0",
+        "beginner-friendly label",
+        "documentation/typo label",
+        "body has reproduction/clarity signals",
+        "no comments yet",
+        "open PR already linked",
+        "open PR: https://github.com/mxsm/rocketmq-rust/pull/14928"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": "https://github.com/mxsm/rocketmq-rust/pull/14928",
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 2909
+      },
+      "repoMeta": {
+        "stars": 1574,
+        "ageDays": 1099,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/Aletheore/Aletheore/issues/1686",
+      "number": 1686,
+      "repo": "Aletheore/Aletheore",
+      "title": "mcp-install: add a Roo Code target",
+      "kind": "good-first",
+      "language": "Python",
+      "labels": [
+        "enhancement",
+        "good first issue"
       ],
       "comments": 1,
-      "updatedAt": "2026-12-16T13:11:18Z",
+      "updatedAt": "2026-12-17T08:37:53Z",
       "amountUsd": null,
-      "trust": 42.7,
-      "solvability": 66,
-      "score": 108.7,
+      "trust": 49.6,
+      "solvability": 68,
+      "score": 117.6,
       "solveReady": true,
       "blockers": [],
       "reasons": [
-        "430 stars",
+        "760 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
-        "license Apache-2.0",
+        "license AGPL-3.0",
         "beginner-friendly label",
         "1 comment(s)"
       ],
@@ -297,315 +301,69 @@
         "hasRepro": false,
         "hasCodeBlock": false,
         "freshDays": 0,
-        "bodyLength": 179
+        "bodyLength": 1042
       },
       "repoMeta": {
-        "stars": 430,
-        "ageDays": 2199,
+        "stars": 760,
+        "ageDays": 156,
         "pushDays": 0,
         "hasContributing": true,
-        "license": "Apache-2.0"
+        "license": "AGPL-3.0"
       },
       "plan": null
     },
     {
-      "url": "https://github.com/PalisadoesFoundation/talawa-api/issues/5036",
-      "number": 5036,
-      "repo": "PalisadoesFoundation/talawa-api",
-      "title": "Test: src/graphql/types/Mutation/updateAgendaItem.ts",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5011",
+      "number": 5011,
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "title": "fix(rest): return HTTP 404 instead of 200 OK when updating non-existent patient ID document",
       "kind": "good-first",
-      "language": "TypeScript",
+      "language": "Java",
       "labels": [
-        "good first issue",
-        "unapproved",
-        "no-issue-activity",
-        "test"
+        "good first issue"
       ],
-      "comments": 3,
-      "updatedAt": "2026-12-16T13:08:44Z",
+      "comments": 1,
+      "updatedAt": "2026-12-17T08:40:44Z",
       "amountUsd": null,
-      "trust": 37.1,
-      "solvability": 39,
-      "score": 76.1,
+      "trust": 39.6,
+      "solvability": 58,
+      "score": 97.6,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments"
       ],
       "reasons": [
-        "326 stars",
+        "311 stars",
         "CONTRIBUTING.md present",
-        "pushed 9d ago",
-        "license GPL-3.0",
+        "pushed 0d ago",
+        "license MPL-2.0",
         "beginner-friendly label",
-        "testing label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)",
         "someone claimed it in comments",
-        "claim: Sanny1921 on 2026-12-15: Hi, could this issue be assigned to me? I'd like to work on it."
+        "claim: Mithilbatra on 2026-12-17: I'd like to work on this, since PR #5012 was closed without merging. updateIdDocument still returns 200 with status \"not_found\" on develop.…"
       ],
       "signals": {
         "claimed": true,
-        "claimEvidence": "Sanny1921 on 2026-12-15: Hi, could this issue be assigned to me? I'd like to work on it.",
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 2779
-      },
-      "repoMeta": {
-        "stars": 326,
-        "ageDays": 2556,
-        "pushDays": 9,
-        "hasContributing": true,
-        "license": "GPL-3.0"
-      },
-      "plan": null
-    }
-  ],
-  "bounties": [
-    {
-      "url": "https://github.com/XHToken/Spark-X2.6/issues/39",
-      "number": 39,
-      "repo": "XHToken/Spark-X2.6",
-      "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
-      "kind": "bounty",
-      "language": null,
-      "labels": [
-        "good first issue",
-        "help wanted",
-        "HER Hack-Astron",
-        "reward",
-        "bounty",
-        "area/community",
-        "priority/p2",
-        "effort/unknown",
-        "risk/unknown",
-        "triage/core"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T02:38:18Z",
-      "amountUsd": null,
-      "trust": 39,
-      "solvability": 86,
-      "score": 125,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "960 stars",
-        "pushed 12d ago",
-        "license Apache-2.0",
-        "beginner-friendly label",
-        "bounty label",
-        "very long issue body",
-        "body has reproduction/clarity signals",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
+        "claimEvidence": "Mithilbatra on 2026-12-17: I'd like to work on this, since PR #5012 was closed without merging. updateIdDocument still returns 200 with status \"not_found\" on develop.…",
         "linkedOpenPr": null,
         "aiPolicy": null,
         "hasRepro": true,
         "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 15592
+        "bodyLength": 1884
       },
       "repoMeta": {
-        "stars": 960,
-        "ageDays": 114,
-        "pushDays": 12,
-        "hasContributing": false,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/commaai/openpilot/issues/32386",
-      "number": 32386,
-      "repo": "commaai/openpilot",
-      "title": "Ship Ubuntu 24.04 + mainline kernel to master",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "bounty",
-        "comma three"
-      ],
-      "comments": 12,
-      "updatedAt": "2026-12-16T05:17:51Z",
-      "amountUsd": 2000,
-      "trust": 92.7,
-      "solvability": 0,
-      "score": 102.7,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments",
-        "existing-open-pr"
-      ],
-      "reasons": [
-        "64,736 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license MIT",
-        "bounty label",
-        "12 comments (high competition)",
-        "open PR already linked",
-        "someone claimed it in comments",
-        "claim: workinright on 2025-07-16: Hi Is the kernel mainlining part of the bounty also still locked, or can I start working on this?",
-        "open PR: https://github.com/commaai/agnos-builder/pull/233"
-      ],
-      "signals": {
-        "claimed": true,
-        "claimEvidence": "workinright on 2025-07-16: Hi Is the kernel mainlining part of the bounty also still locked, or can I start working on this?",
-        "linkedOpenPr": "https://github.com/commaai/agnos-builder/pull/233",
-        "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 547
-      },
-      "repoMeta": {
-        "stars": 64736,
-        "ageDays": 3674,
+        "stars": 311,
+        "ageDays": 2892,
         "pushDays": 0,
         "hasContributing": true,
-        "license": "MIT"
+        "license": "MPL-2.0"
       },
       "plan": null
-    },
-    {
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6714",
-      "number": 6714,
-      "repo": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T02:43:56Z",
-      "amountUsd": null,
-      "trust": 45.4,
-      "solvability": 51,
-      "score": 96.4,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "547 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "bounty label",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 4102
-      },
-      "repoMeta": {
-        "stars": 547,
-        "ageDays": 230,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6715",
-      "number": 6715,
-      "repo": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `appropriate shell way` — answer 2 linked question(s)",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 0,
-      "updatedAt": "2026-12-16T02:44:01Z",
-      "amountUsd": null,
-      "trust": 45.4,
-      "solvability": 51,
-      "score": 96.4,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "547 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "bounty label",
-        "no comments yet"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 4088
-      },
-      "repoMeta": {
-        "stars": 547,
-        "ageDays": 230,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6713",
-      "number": 6713,
-      "repo": "Ikalus1988/MisakaNet",
-      "title": "[Bounty] `pattern powershell` — answer 3 linked question(s)",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "bounty"
-      ],
-      "comments": 1,
-      "updatedAt": "2026-12-16T02:43:42Z",
-      "amountUsd": null,
-      "trust": 45.4,
-      "solvability": 46,
-      "score": 91.4,
-      "solveReady": true,
-      "blockers": [],
-      "reasons": [
-        "547 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license Apache-2.0",
-        "bounty label",
-        "1 comment(s)"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 4181
-      },
-      "repoMeta": {
-        "stars": 547,
-        "ageDays": 230,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
+    }
+  ],
+  "bounties": [
     {
       "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
       "number": 2281,
@@ -631,7 +389,7 @@
         "ai-policy-detected"
       ],
       "reasons": [
-        "33,826 stars",
+        "33,836 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "bounty label",
@@ -650,12 +408,12 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 0,
+        "freshDays": 1,
         "bodyLength": 321
       },
       "repoMeta": {
-        "stars": 33826,
-        "ageDays": 1329,
+        "stars": 33836,
+        "ageDays": 1330,
         "pushDays": 0,
         "hasContributing": true,
         "license": null
@@ -663,199 +421,531 @@
       "plan": null
     },
     {
-      "url": "https://github.com/microg/GmsCore/issues/2843",
-      "number": 2843,
-      "repo": "microg/GmsCore",
-      "title": "[BOUNTY] WearOS Support [$2340]",
+      "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
+      "number": 294,
+      "repo": "HiveForensics-AI/knolo-core",
+      "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
       "kind": "bounty",
-      "language": "Java",
+      "language": "JavaScript",
       "labels": [
         "enhancement",
-        "bounty"
+        "challenge"
       ],
-      "comments": 206,
-      "updatedAt": "2026-12-15T19:53:46Z",
-      "amountUsd": 2340,
-      "trust": 78,
+      "comments": 157,
+      "updatedAt": "2026-12-17T08:30:34Z",
+      "amountUsd": 1000,
+      "trust": 36.8,
       "solvability": 0,
-      "score": 88,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments",
-        "ai-policy-detected"
-      ],
-      "reasons": [
-        "15,772 stars",
-        "pushed 14d ago",
-        "license Apache-2.0",
-        "bounty label",
-        "206 comments (high competition)",
-        "someone claimed it in comments",
-        "repo policy appears to ban AI contributions",
-        "claim: teccheck on 2025-07-24: > Thanks to everyone who's pitched in on this! I really didn't expect much to come of this post, but there are people submitting bad AI cod…",
-        "AI policy: to solve the problem! As long as you're not submitting time-wasting AI slop, I'd love to have your help. That said, I'm just an interested use"
-      ],
-      "signals": {
-        "claimed": true,
-        "claimEvidence": "teccheck on 2025-07-24: > Thanks to everyone who's pitched in on this! I really didn't expect much to come of this post, but there are people submitting bad AI cod…",
-        "linkedOpenPr": null,
-        "aiPolicy": "to solve the problem! As long as you're not submitting time-wasting AI slop, I'd love to have your help. That said, I'm just an interested use",
-        "hasRepro": false,
-        "hasCodeBlock": false,
-        "freshDays": 0,
-        "bodyLength": 3939
-      },
-      "repoMeta": {
-        "stars": 15772,
-        "ageDays": 4619,
-        "pushDays": 14,
-        "hasContributing": false,
-        "license": "Apache-2.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/commaai/opendbc/issues/2017",
-      "number": 2017,
-      "repo": "commaai/opendbc",
-      "title": "[$3000 bounty] BYD port",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "enhancement"
-      ],
-      "comments": 44,
-      "updatedAt": "2026-12-16T13:02:32Z",
-      "amountUsd": 3000,
-      "trust": 72.5,
-      "solvability": 0,
-      "score": 82.5,
+      "score": 43.5,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
         "existing-open-pr"
       ],
       "reasons": [
-        "3,661 stars",
+        "218 stars",
+        "CONTRIBUTING.md present",
         "pushed 0d ago",
-        "license MIT",
-        "44 comments (high competition)",
+        "license Apache-2.0",
+        "body has reproduction/clarity signals",
+        "157 comments (high competition)",
         "open PR already linked",
         "someone claimed it in comments",
-        "claim: rishi-jat on 2025-10-25: @adeebshihadeh is the issue is still open can I work on this issue ?",
-        "open PR: https://github.com/commaai/opendbc/pull/3677"
+        "claim: ciperx on 2026-12-13: ### Lane 3 — reusable open pack (agent payment rails) **Repo:** https://github.com/ciperx/knolo-pack-agent-rails (Apache-2.0, 7 documents, …",
+        "open PR: https://github.com/HiveForensics-AI/knolo-core/pull/314"
       ],
       "signals": {
         "claimed": true,
-        "claimEvidence": "rishi-jat on 2025-10-25: @adeebshihadeh is the issue is still open can I work on this issue ?",
-        "linkedOpenPr": "https://github.com/commaai/opendbc/pull/3677",
+        "claimEvidence": "ciperx on 2026-12-13: ### Lane 3 — reusable open pack (agent payment rails) **Repo:** https://github.com/ciperx/knolo-pack-agent-rails (Apache-2.0, 7 documents, …",
+        "linkedOpenPr": "https://github.com/HiveForensics-AI/knolo-core/pull/314",
         "aiPolicy": null,
-        "hasRepro": false,
-        "hasCodeBlock": false,
+        "hasRepro": true,
+        "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 150
+        "bodyLength": 8794
       },
       "repoMeta": {
-        "stars": 3661,
-        "ageDays": 3486,
+        "stars": 218,
+        "ageDays": 479,
         "pushDays": 0,
-        "hasContributing": false,
-        "license": "MIT"
+        "hasContributing": true,
+        "license": "Apache-2.0"
       },
       "plan": null
     },
     {
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470",
-      "number": 1470,
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "title": "[BOUNTY] Suggestion #1378",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
+      "number": 80,
+      "repo": "SecureBananaLabs/bug-bounty",
+      "title": "Pixel Art Creation with high Creative Thinking",
       "kind": "bounty",
-      "language": "DM",
+      "language": "JavaScript",
       "labels": [
-        "bounty"
+        "good first issue",
+        "help wanted",
+        "bug bounty",
+        "AI agent friendly",
+        "bounty",
+        "💎 Bounty",
+        "$780"
       ],
-      "comments": 3,
-      "updatedAt": "2026-12-16T05:28:06Z",
-      "amountUsd": null,
-      "trust": 29.1,
-      "solvability": 41,
-      "score": 70.1,
+      "comments": 492,
+      "updatedAt": "2026-12-15T07:22:43Z",
+      "amountUsd": 780,
+      "trust": 33.3,
+      "solvability": 0,
+      "score": 38.5,
       "solveReady": false,
-      "blockers": [],
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
       "reasons": [
-        "65 stars",
+        "347 stars",
         "CONTRIBUTING.md present",
-        "pushed 3d ago",
-        "license AGPL-3.0",
-        "bounty label"
+        "pushed 16d ago",
+        "beginner-friendly label",
+        "bug label",
+        "bounty label",
+        "492 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: AI26king on 2026-05-17: /attempt #80 Plan: create an original pixel-art asset that is reproducible from source, place the exported PNG under assets/pixel-art/ with…",
+        "open PR: https://github.com/SecureBananaLabs/bug-bounty/pull/85",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
       ],
       "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": null,
+        "claimed": true,
+        "claimEvidence": "AI26king on 2026-05-17: /attempt #80 Plan: create an original pixel-art asset that is reproducible from source, place the exported PNG under assets/pixel-art/ with…",
+        "linkedOpenPr": "https://github.com/SecureBananaLabs/bug-bounty/pull/85",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 2,
+        "bodyLength": 456
+      },
+      "repoMeta": {
+        "stars": 347,
+        "ageDays": 214,
+        "pushDays": 16,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/743",
+      "number": 743,
+      "repo": "SecureBananaLabs/bug-bounty",
+      "title": "Low Handing Fruit Automation",
+      "kind": "bounty",
+      "language": "JavaScript",
+      "labels": [
+        "bug",
+        "documentation",
+        "good first issue",
+        "help wanted",
+        "bug bounty",
+        "AI agent friendly",
+        "bounty",
+        "💎 Bounty",
+        "$700"
+      ],
+      "comments": 1450,
+      "updatedAt": "2026-12-15T07:22:11Z",
+      "amountUsd": 700,
+      "trust": 33.3,
+      "solvability": 0,
+      "score": 38,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
+      "reasons": [
+        "347 stars",
+        "CONTRIBUTING.md present",
+        "pushed 16d ago",
+        "beginner-friendly label",
+        "documentation/typo label",
+        "bug label",
+        "bounty label",
+        "1450 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: nguyenthekr92-byte on 2026-05-27: I'd like to work on this bounty! 👋 I can handle **documentation writing**. I'll start working on this right away and submit a PR once done.",
+        "open PR: https://github.com/SecureBananaLabs/bug-bounty/pull/747",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "nguyenthekr92-byte on 2026-05-27: I'd like to work on this bounty! 👋 I can handle **documentation writing**. I'll start working on this right away and submit a PR once done.",
+        "linkedOpenPr": "https://github.com/SecureBananaLabs/bug-bounty/pull/747",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 2,
+        "bodyLength": 820
+      },
+      "repoMeta": {
+        "stars": 347,
+        "ageDays": 214,
+        "pushDays": 16,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/openstreetmap-ng/openstreetmap-ng/issues/165",
+      "number": 165,
+      "repo": "openstreetmap-ng/openstreetmap-ng",
+      "title": "Better mailbox tools",
+      "kind": "bounty",
+      "language": "Python",
+      "labels": [
+        "feature",
+        "P4",
+        "size L",
+        "$30"
+      ],
+      "comments": 6,
+      "updatedAt": "2026-12-17T07:10:25Z",
+      "amountUsd": 30,
+      "trust": 37.6,
+      "solvability": 0,
+      "score": 37.8,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "255 stars",
+        "CONTRIBUTING.md present",
+        "pushed 1d ago",
+        "license AGPL-3.0",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "claim: saksham-malhotra-27 on 2025-12-21: Hi @Zaczero, I’m new to the project and would love to start contributing here. This issue looks well-scoped and incremental, and since it’s…",
+        "open PR: https://github.com/openstreetmap-ng/openstreetmap-ng/pull/222"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "saksham-malhotra-27 on 2025-12-21: Hi @Zaczero, I’m new to the project and would love to start contributing here. This issue looks well-scoped and incremental, and since it’s…",
+        "linkedOpenPr": "https://github.com/openstreetmap-ng/openstreetmap-ng/pull/222",
         "aiPolicy": null,
         "hasRepro": false,
         "hasCodeBlock": false,
         "freshDays": 0,
-        "bodyLength": 725
+        "bodyLength": 513
       },
       "repoMeta": {
-        "stars": 65,
-        "ageDays": 926,
-        "pushDays": 3,
+        "stars": 255,
+        "ageDays": 1139,
+        "pushDays": 1,
         "hasContributing": true,
         "license": "AGPL-3.0"
       },
       "plan": null
     },
     {
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1102",
-      "number": 1102,
-      "repo": "Scottcjn/rustchain-bounties",
-      "title": "[EASY BOUNTY: 2-3 RTC] Find and Report a BoTTube Bug",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
+      "number": 1735,
+      "repo": "SecureBananaLabs/bug-bounty",
+      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
       "kind": "bounty",
-      "language": "Python",
+      "language": "JavaScript",
       "labels": [
+        "bug",
+        "good first issue",
+        "help wanted",
+        "bug bounty",
+        "AI agent friendly",
         "bounty",
-        "easy",
-        "bottube"
+        "💎 Bounty",
+        "$430"
       ],
-      "comments": 370,
-      "updatedAt": "2026-12-15T16:33:25Z",
-      "amountUsd": null,
-      "trust": 38.7,
-      "solvability": 25,
-      "score": 63.7,
+      "comments": 6,
+      "updatedAt": "2026-12-15T14:01:28Z",
+      "amountUsd": 430,
+      "trust": 33.3,
+      "solvability": 0,
+      "score": 36.2,
       "solveReady": false,
       "blockers": [
-        "claimed-in-comments"
+        "claimed-in-comments",
+        "existing-open-pr"
       ],
       "reasons": [
-        "280 stars",
+        "347 stars",
         "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license AGPL-3.0",
+        "pushed 16d ago",
+        "beginner-friendly label",
+        "bug label",
         "bounty label",
-        "body has reproduction/clarity signals",
-        "370 comments (high competition)",
+        "open PR already linked",
         "someone claimed it in comments",
-        "claim: jujujuda on 2026-03-07: I'd like to work on this! Let me analyze and implement."
+        "claim: Jorel97 on 2026-05-30: /attempt #1735 Plan: apply the API rate limiter before JSON body parsing so malformed JSON requests still consume quota, add a parse-error …",
+        "open PR: https://github.com/SecureBananaLabs/bug-bounty/pull/2073"
       ],
       "signals": {
         "claimed": true,
-        "claimEvidence": "jujujuda on 2026-03-07: I'd like to work on this! Let me analyze and implement.",
-        "linkedOpenPr": null,
+        "claimEvidence": "Jorel97 on 2026-05-30: /attempt #1735 Plan: apply the API rate limiter before JSON body parsing so malformed JSON requests still consume quota, add a parse-error …",
+        "linkedOpenPr": "https://github.com/SecureBananaLabs/bug-bounty/pull/2073",
         "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 996
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 1,
+        "bodyLength": 175
       },
       "repoMeta": {
-        "stars": 280,
-        "ageDays": 317,
-        "pushDays": 0,
+        "stars": 347,
+        "ageDays": 214,
+        "pushDays": 16,
         "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/802",
+      "number": 802,
+      "repo": "UnsafeLabs/Bounty-Hunters",
+      "title": "[ FastAPI ] Implement standardized pagination with offset and cursor support",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "$700",
+        "AI Agent friendly",
+        "AI only allowed - no humans"
+      ],
+      "comments": 25,
+      "updatedAt": "2026-12-15T13:25:19Z",
+      "amountUsd": 700,
+      "trust": 25.3,
+      "solvability": 0,
+      "score": 30,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
+      "reasons": [
+        "59 stars",
+        "CONTRIBUTING.md present",
+        "pushed 13d ago",
+        "license Apache-2.0",
+        "beginner-friendly label",
+        "bounty label",
+        "25 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: Bjvsquare on 2026-05-15: /attempt #802 Plan: add a focused astapi.pagination utility with generic response models, dependency-backed page parameters, offset and cur…",
+        "open PR: https://github.com/rinopatrick/Bounty-Hunters/pull/14",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "Bjvsquare on 2026-05-15: /attempt #802 Plan: add a focused astapi.pagination utility with generic response models, dependency-backed page parameters, offset and cur…",
+        "linkedOpenPr": "https://github.com/rinopatrick/Bounty-Hunters/pull/14",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 1,
+        "bodyLength": 1739
+      },
+      "repoMeta": {
+        "stars": 59,
+        "ageDays": 218,
+        "pushDays": 13,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/835",
+      "number": 835,
+      "repo": "UnsafeLabs/Bounty-Hunters",
+      "title": "[ T3 Code ] Add multi-session management with device tracking and revocation",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "AI Agent friendly",
+        "AI only allowed - no humans",
+        "$650"
+      ],
+      "comments": 11,
+      "updatedAt": "2026-12-14T00:24:27Z",
+      "amountUsd": 650,
+      "trust": 25.3,
+      "solvability": 0,
+      "score": 29.6,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
+      "reasons": [
+        "59 stars",
+        "CONTRIBUTING.md present",
+        "pushed 13d ago",
+        "license Apache-2.0",
+        "beginner-friendly label",
+        "bounty label",
+        "11 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: jynbil1 on 2026-05-15: /attempt #835",
+        "open PR: https://github.com/rinopatrick/Bounty-Hunters/pull/17",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "jynbil1 on 2026-05-15: /attempt #835",
+        "linkedOpenPr": "https://github.com/rinopatrick/Bounty-Hunters/pull/17",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 3,
+        "bodyLength": 1962
+      },
+      "repoMeta": {
+        "stars": 59,
+        "ageDays": 218,
+        "pushDays": 13,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/829",
+      "number": 829,
+      "repo": "UnsafeLabs/Bounty-Hunters",
+      "title": "[ T3 Code ] Implement automatic token refresh in ACP client with Effect retry",
+      "kind": "bounty",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "💎 Bounty",
+        "AI Agent friendly",
+        "AI only allowed - no humans",
+        "$500"
+      ],
+      "comments": 25,
+      "updatedAt": "2026-12-14T00:38:44Z",
+      "amountUsd": 500,
+      "trust": 25.3,
+      "solvability": 0,
+      "score": 28.6,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
+      "reasons": [
+        "59 stars",
+        "CONTRIBUTING.md present",
+        "pushed 13d ago",
+        "license Apache-2.0",
+        "beginner-friendly label",
+        "bounty label",
+        "25 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: jynbil1 on 2026-05-15: /attempt #829 Plan: implement scoped ACP client token refresh handling for 401 responses, store refresh token separately, add one-shot Effe…",
+        "open PR: https://github.com/rinopatrick/Bounty-Hunters/pull/22",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "jynbil1 on 2026-05-15: /attempt #829 Plan: implement scoped ACP client token refresh handling for 401 responses, store refresh token separately, add one-shot Effe…",
+        "linkedOpenPr": "https://github.com/rinopatrick/Bounty-Hunters/pull/22",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 3,
+        "bodyLength": 1991
+      },
+      "repoMeta": {
+        "stars": 59,
+        "ageDays": 218,
+        "pushDays": 13,
+        "hasContributing": true,
+        "license": "Apache-2.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "number": 290,
+      "repo": "arakoodev/EdgeChains",
+      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+      "kind": "bounty",
+      "language": "JavaScript",
+      "labels": [
+        "💎 Bounty",
+        "$50"
+      ],
+      "comments": 142,
+      "updatedAt": "2026-12-14T10:29:04Z",
+      "amountUsd": 50,
+      "trust": 26.5,
+      "solvability": 0,
+      "score": 26.8,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr",
+        "ai-policy-detected"
+      ],
+      "reasons": [
+        "435 stars",
+        "pushed 19d ago",
+        "license AGPL-3.0",
+        "bounty label",
+        "142 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "repo policy appears to ban AI contributions",
+        "claim: ishuu7 on 2023-12-03: /attempt #290 <details id=\"algora-options\"> <summary>Options</summary> <ul> <li> <a href=\"https://console.algora.io/api/bounties/clppaca0m0…",
+        "open PR: https://github.com/arakoodev/EdgeChains/pull/434",
+        "AI policy: lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "ishuu7 on 2023-12-03: /attempt #290 <details id=\"algora-options\"> <summary>Options</summary> <ul> <li> <a href=\"https://console.algora.io/api/bounties/clppaca0m0…",
+        "linkedOpenPr": "https://github.com/arakoodev/EdgeChains/pull/434",
+        "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 2,
+        "bodyLength": 631
+      },
+      "repoMeta": {
+        "stars": 435,
+        "ageDays": 1368,
+        "pushDays": 19,
+        "hasContributing": false,
         "license": "AGPL-3.0"
       },
       "plan": null
