@@ -1,8 +1,8 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-19T08:15:39.066Z_
+_Updated 2026-12-20T08:31:43.771Z_
 
-8 approachable issues and 10 bounties. "ready" means no blockers were detected and the solvability score passed the threshold; always verify manually and respect each project's rules.
+12 approachable issues and 10 bounties. "ready" means no blockers were detected and the solvability score passed the threshold; always verify manually and respect each project's rules.
 
 ## 1. Start here: good first issues
 
@@ -10,14 +10,18 @@ Active, established repos; unassigned; low competition.
 
 | # | Repo | Issue | Lang | Stars | Comments | Solvability | Status | Plan | Updated |
 |---|------|-------|------|-------|----------|-------------|--------|------|---------|
-| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🗻 Add new Theme: J-Pop Energy (goo…](https://github.com/lingdojo/kana-dojo/issues/35783) | TypeScript | 4,018 | 1 | 90 | ready | - | 2026-12-19 |
-| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎑 Add new Japanese Proverb 1433 (g…](https://github.com/lingdojo/kana-dojo/issues/35786) | TypeScript | 4,018 | 1 | 90 | ready | - | 2026-12-19 |
-| 3 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍚 Add new Trivia Question 1026 (go…](https://github.com/lingdojo/kana-dojo/issues/35788) | TypeScript | 4,018 | 1 | 90 | ready | - | 2026-12-19 |
-| 4 | alokemajumder/pfsense-mcp-server | [Docs: reconcile the test count (README says 661, badge says 710)](https://github.com/alokemajumder/pfsense-mcp-server/issues/114) | Python | 130 | 0 | 81 | ready | - | 2026-12-19 |
-| 5 | alokemajumder/pfsense-mcp-server | [Send parent_id for schedule time-range tools (part of #79)](https://github.com/alokemajumder/pfsense-mcp-server/issues/115) | Python | 130 | 0 | 79 | ready | - | 2026-12-19 |
-| 6 | alokemajumder/pfsense-mcp-server | [Send parent_id for DHCP address pool and custom option tools (part of…](https://github.com/alokemajumder/pfsense-mcp-server/issues/116) | Python | 130 | 0 | 79 | ready | - | 2026-12-19 |
-| 7 | ChurchCRM/CRM | [Validate fundraiser buyer-number holder IDs on save](https://github.com/ChurchCRM/CRM/issues/13821) | PHP | 1,023 | 0 | 30 | blocked: existing-open-pr | - | 2026-12-19 |
-| 8 | d-kavinraja/revora | [chore: tighten Ruff baseline (38 stale entries)](https://github.com/d-kavinraja/revora/issues/112) | Python | 140 | 0 | 26 | blocked: existing-open-pr | - | 2026-12-19 |
+| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍜 Add new Video Game Quote 334 (go…](https://github.com/lingdojo/kana-dojo/issues/35861) | TypeScript | 4,026 | 1 | 90 | ready | - | 2026-12-20 |
+| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎎 Add new Japanese Idiom 981 (good…](https://github.com/lingdojo/kana-dojo/issues/35863) | TypeScript | 4,026 | 1 | 90 | ready | - | 2026-12-20 |
+| 3 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍱 Add new False Friend Pair 835 (g…](https://github.com/lingdojo/kana-dojo/issues/35867) | TypeScript | 4,026 | 1 | 90 | ready | - | 2026-12-20 |
+| 4 | code-charity/youtube | [💡Suggestion: time display in fullscreen mode](https://github.com/code-charity/youtube/issues/4578) | JavaScript | 4,730 | 0 | 77 | ready | - | 2026-12-20 |
+| 5 | mxsm/rocketmq-rust | [[Enhancement✨] Update tonic from 0.14.9 to 0.14.11 (cargo: rocketmq-a…](https://github.com/mxsm/rocketmq-rust/issues/15163) | Rust | 1,586 | 0 | 97 | ready | - | 2026-12-20 |
+| 6 | objectionary/eo | [No integration test runs `eo:infer` or `eo:vet` in `eo-integration-te…](https://github.com/objectionary/eo/issues/10285) | Java | 1,499 | 3 | 93 | ready | - | 2026-12-20 |
+| 7 | fork-commit-merge/fork-commit-merge | [Fork, Commit, Merge - Easy Issue (Zig)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8725) | CSS | 531 | 0 | 95 | ready | - | 2026-12-20 |
+| 8 | fork-commit-merge/fork-commit-merge | [Fork, Commit, Merge - Easy Issue 3 (JavaScript)](https://github.com/fork-commit-merge/fork-commit-merge/issues/8768) | CSS | 531 | 0 | 95 | ready | - | 2026-12-20 |
+| 9 | wuisabel-gif/MemWhale | [docs(cli): complete and document mw --shell in bash, zsh, fish, and t…](https://github.com/wuisabel-gif/MemWhale/issues/912) | Rust | 182 | 0 | 100 | ready | - | 2026-12-20 |
+| 10 | wuisabel-gif/MemWhale | [docs(man): describe mw handoff in the COMMANDS section of mw(1)](https://github.com/wuisabel-gif/MemWhale/issues/913) | Rust | 182 | 0 | 100 | ready | - | 2026-12-20 |
+| 11 | wuisabel-gif/MemWhale | [test(windows): install MemoryWhale with Scoop on a real machine and r…](https://github.com/wuisabel-gif/MemWhale/issues/915) | Rust | 182 | 0 | 100 | ready | - | 2026-12-20 |
+| 12 | objectionary/eo | [EO code and docs use “receiver” and “parent” for the same ρ attribute](https://github.com/objectionary/eo/issues/10317) | Java | 1,499 | 0 | 83 | ready | - | 2026-12-20 |
 
 ## 2. Bounties
 
@@ -25,16 +29,16 @@ Filtered for basic trust signals. Amounts come from issue text/labels and may be
 
 | # | Amount | Repo | Issue | Stars | Comments | Solvability | Status | Plan | Updated |
 |---|--------|------|-------|-------|----------|-------------|--------|------|---------|
-| 1 | $50 | sybil-solutions/local-ai-registry | [Card support and $50 bounty request for NVIDIA RTX 3050 Laptop GPU (4…](https://github.com/sybil-solutions/local-ai-registry/issues/736) | 561 | 1 | 46.3 | ready | - | 2026-12-19 |
-| 2 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,859 | 223 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-19 |
-| 3 | ? | highlight/highlight | [document sveltekit backend instrumentation](https://github.com/highlight/highlight/issues/8032) | 9,398 | 117 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-17 |
-| 4 | $50 | sybil-solutions/local-ai-registry | [Card support and $50 bounty request for NVIDIA GeForce RTX 2060 SUPER…](https://github.com/sybil-solutions/local-ai-registry/issues/739) | 561 | 2 | 38.3 | blocked: claimed-in-comments | - | 2026-12-19 |
-| 5 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 5 RTC] docs: reconcile the two miner config paths (/opt/rust…](https://github.com/Scottcjn/rustchain-bounties/issues/17182) | 280 | 54 | 10 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-18 |
-| 6 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 259 | 232 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-19 |
-| 7 | $780 | SecureBananaLabs/bug-bounty | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | 347 | 492 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-15 |
-| 8 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 25 RTC] Node liveness checks must validate the /health BODY,…](https://github.com/Scottcjn/rustchain-bounties/issues/17180) | 280 | 26 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-18 |
-| 9 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunne…](https://github.com/Scottcjn/rustchain-bounties/issues/17181) | 280 | 53 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-18 |
-| 10 | $700 | SecureBananaLabs/bug-bounty | [Low Handing Fruit Automation](https://github.com/SecureBananaLabs/bug-bounty/issues/743) | 347 | 1450 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-15 |
+| 1 | $2,340 | microg/GmsCore | [[BOUNTY] WearOS Support [$2340]](https://github.com/microg/GmsCore/issues/2843) | 15,817 | 215 | 0 | blocked: claimed-in-comments, ai-policy-detected | - | 2026-12-20 |
+| 2 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,865 | 224 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-19 |
+| 3 | ? | highlight/highlight | [document sveltekit backend instrumentation](https://github.com/highlight/highlight/issues/8032) | 9,400 | 117 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-17 |
+| 4 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 562 | 263 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-20 |
+| 5 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 3-5 RTC] Write an honest RustChain explainer thread or dev.t…](https://github.com/Scottcjn/rustchain-bounties/issues/16242) | 280 | 45 | 5 | blocked: claimed-in-comments | - | 2026-12-20 |
+| 6 | $780 | SecureBananaLabs/bug-bounty | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | 347 | 492 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-15 |
+| 7 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunne…](https://github.com/Scottcjn/rustchain-bounties/issues/17181) | 280 | 55 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-20 |
+| 8 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 20 RTC] Catalog provider agent: list real work on the node /…](https://github.com/Scottcjn/rustchain-bounties/issues/17184) | 280 | 23 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-20 |
+| 9 | $700 | SecureBananaLabs/bug-bounty | [Low Handing Fruit Automation](https://github.com/SecureBananaLabs/bug-bounty/issues/743) | 347 | 1450 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-15 |
+| 10 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 7 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-18 |
 
 ## Next steps
 
