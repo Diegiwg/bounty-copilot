@@ -1,11 +1,59 @@
 {
-  "generatedAt": "2026-12-22T09:18:23.845Z",
+  "generatedAt": "2026-12-23T08:57:08.600Z",
   "goodFirst": [
     {
-      "url": "https://github.com/lingdojo/kana-dojo/issues/36019",
-      "number": 36019,
+      "url": "https://github.com/plotly/plotly.js/issues/8265",
+      "number": 8265,
+      "repo": "plotly/plotly.js",
+      "title": "[BUG]: \"Log\" button on a labelled scattergl chart throws when the first x value is 0",
+      "kind": "good-first",
+      "language": "JavaScript",
+      "labels": [
+        "bug",
+        "good-first-issue",
+        "P3"
+      ],
+      "comments": 4,
+      "updatedAt": "2026-12-23T08:45:53Z",
+      "amountUsd": null,
+      "trust": 92.7,
+      "solvability": 89,
+      "score": 181.7,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "18,438 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license MIT",
+        "beginner-friendly label",
+        "bug label",
+        "body has reproduction/clarity signals"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 3227
+      },
+      "repoMeta": {
+        "stars": 18438,
+        "ageDays": 4065,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "MIT"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/lingdojo/kana-dojo/issues/36129",
+      "number": 36129,
       "repo": "lingdojo/kana-dojo",
-      "title": "[good first issue, hacktoberfest] 🍁 Add new Example Sentence 1006 (good-first-issue)",
+      "title": "[good first issue, hacktoberfest] 🍥 Add new Grammar Point 1365 (good-first-issue)",
       "kind": "good-first",
       "language": "TypeScript",
       "labels": [
@@ -19,7 +67,7 @@
         "good-first-issue"
       ],
       "comments": 1,
-      "updatedAt": "2026-12-22T01:50:58Z",
+      "updatedAt": "2026-12-23T06:51:02Z",
       "amountUsd": null,
       "trust": 85.6,
       "solvability": 90,
@@ -27,7 +75,7 @@
       "solveReady": true,
       "blockers": [],
       "reasons": [
-        "4,043 stars",
+        "4,047 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "license AGPL-3.0",
@@ -43,11 +91,11 @@
         "hasRepro": true,
         "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 2748
+        "bodyLength": 2344
       },
       "repoMeta": {
-        "stars": 4043,
-        "ageDays": 574,
+        "stars": 4047,
+        "ageDays": 575,
         "pushDays": 0,
         "hasContributing": true,
         "license": "AGPL-3.0"
@@ -55,113 +103,10 @@
       "plan": null
     },
     {
-      "url": "https://github.com/repowise-dev/repowise/issues/3910",
-      "number": 3910,
-      "repo": "repowise-dev/repowise",
-      "title": "`list_repos` reports a stale `indexed_at` next to a current `last_commit_at_index`",
-      "kind": "good-first",
-      "language": "Python",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 2,
-      "updatedAt": "2026-12-22T09:14:53Z",
-      "amountUsd": null,
-      "trust": 92.7,
-      "solvability": 49,
-      "score": 141.7,
-      "solveReady": false,
-      "blockers": [
-        "existing-open-pr"
-      ],
-      "reasons": [
-        "8,671 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license AGPL-3.0",
-        "beginner-friendly label",
-        "bug label",
-        "body has reproduction/clarity signals",
-        "2 comment(s)",
-        "open PR already linked",
-        "open PR: https://github.com/repowise-dev/repowise/pull/3934"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": "https://github.com/repowise-dev/repowise/pull/3934",
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 3941
-      },
-      "repoMeta": {
-        "stars": 8671,
-        "ageDays": 274,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "AGPL-3.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/repowise-dev/repowise/issues/6335",
-      "number": 6335,
-      "repo": "repowise-dev/repowise",
-      "title": "[Feature] `evidence setup` gives .NET units test timings through a JUnit logger",
-      "kind": "good-first",
-      "language": "Python",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 1,
-      "updatedAt": "2026-12-22T09:14:51Z",
-      "amountUsd": null,
-      "trust": 92.7,
-      "solvability": 43,
-      "score": 135.7,
-      "solveReady": false,
-      "blockers": [
-        "existing-open-pr"
-      ],
-      "reasons": [
-        "8,671 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license AGPL-3.0",
-        "beginner-friendly label",
-        "body has reproduction/clarity signals",
-        "1 comment(s)",
-        "open PR already linked",
-        "open PR: https://github.com/repowise-dev/repowise/pull/6379"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": "https://github.com/repowise-dev/repowise/pull/6379",
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 2073
-      },
-      "repoMeta": {
-        "stars": 8671,
-        "ageDays": 274,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "AGPL-3.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/lingdojo/kana-dojo/issues/36021",
-      "number": 36021,
+      "url": "https://github.com/lingdojo/kana-dojo/issues/36135",
+      "number": 36135,
       "repo": "lingdojo/kana-dojo",
-      "title": "[good first issue, hacktoberfest] 🦊 Add new Learner Mistake 860 (good-first-issue)",
+      "title": "[good first issue, hacktoberfest] 🎍 Add new False Friend Pair 1126 (good-first-issue)",
       "kind": "good-first",
       "language": "TypeScript",
       "labels": [
@@ -175,39 +120,35 @@
         "good-first-issue"
       ],
       "comments": 1,
-      "updatedAt": "2026-12-22T02:51:04Z",
+      "updatedAt": "2026-12-23T08:20:54Z",
       "amountUsd": null,
       "trust": 85.6,
-      "solvability": 45,
-      "score": 130.6,
-      "solveReady": false,
-      "blockers": [
-        "existing-open-pr"
-      ],
+      "solvability": 90,
+      "score": 175.6,
+      "solveReady": true,
+      "blockers": [],
       "reasons": [
-        "4,043 stars",
+        "4,047 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "license AGPL-3.0",
         "beginner-friendly label",
         "body has reproduction/clarity signals",
-        "1 comment(s)",
-        "open PR already linked",
-        "open PR: https://github.com/lingdojo/kana-dojo/pull/36024"
+        "1 comment(s)"
       ],
       "signals": {
         "claimed": false,
         "claimEvidence": null,
-        "linkedOpenPr": "https://github.com/lingdojo/kana-dojo/pull/36024",
+        "linkedOpenPr": null,
         "aiPolicy": null,
         "hasRepro": true,
         "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 2490
+        "bodyLength": 2536
       },
       "repoMeta": {
-        "stars": 4043,
-        "ageDays": 574,
+        "stars": 4047,
+        "ageDays": 575,
         "pushDays": 0,
         "hasContributing": true,
         "license": "AGPL-3.0"
@@ -215,215 +156,426 @@
       "plan": null
     },
     {
-      "url": "https://github.com/lingdojo/kana-dojo/issues/36027",
-      "number": 36027,
-      "repo": "lingdojo/kana-dojo",
-      "title": "[good first issue, hacktoberfest] 🐡 Add new Theme: Autumn Maple (good-first-issue)",
+      "url": "https://github.com/devicons/devicon/issues/2064",
+      "number": 2064,
+      "repo": "devicons/devicon",
+      "title": "[ICON REQUEST]: Imba",
       "kind": "good-first",
-      "language": "TypeScript",
+      "language": "CSS",
       "labels": [
-        "help wanted",
+        "request:icon",
         "good first issue",
-        "hacktoberfest",
-        "community",
-        "low hanging fruit",
-        "up-for-grabs",
-        "first-timers-only",
-        "good-first-issue"
+        "in-develop"
       ],
-      "comments": 1,
-      "updatedAt": "2026-12-22T04:50:56Z",
-      "amountUsd": null,
-      "trust": 85.6,
-      "solvability": 45,
-      "score": 130.6,
-      "solveReady": false,
-      "blockers": [
-        "existing-open-pr"
-      ],
-      "reasons": [
-        "4,043 stars",
-        "CONTRIBUTING.md present",
-        "pushed 0d ago",
-        "license AGPL-3.0",
-        "beginner-friendly label",
-        "body has reproduction/clarity signals",
-        "1 comment(s)",
-        "open PR already linked",
-        "open PR: https://github.com/lingdojo/kana-dojo/pull/36033"
-      ],
-      "signals": {
-        "claimed": false,
-        "claimEvidence": null,
-        "linkedOpenPr": "https://github.com/lingdojo/kana-dojo/pull/36033",
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 2650
-      },
-      "repoMeta": {
-        "stars": 4043,
-        "ageDays": 574,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "AGPL-3.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/repowise-dev/repowise/issues/4426",
-      "number": 4426,
-      "repo": "repowise-dev/repowise",
-      "title": "[Bug] Extract Method for Java drops a write when a `continue` in a switch arm leaves the loop",
-      "kind": "good-first",
-      "language": "Python",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 2,
-      "updatedAt": "2026-12-22T09:14:55Z",
+      "comments": 0,
+      "updatedAt": "2026-12-23T08:51:35Z",
       "amountUsd": null,
       "trust": 92.7,
-      "solvability": 21,
-      "score": 113.7,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments",
-        "existing-open-pr"
-      ],
+      "solvability": 71,
+      "score": 163.7,
+      "solveReady": true,
+      "blockers": [],
       "reasons": [
-        "8,671 stars",
+        "11,897 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
-        "license AGPL-3.0",
-        "beginner-friendly label",
-        "bug label",
-        "body has reproduction/clarity signals",
-        "2 comment(s)",
-        "open PR already linked",
-        "someone claimed it in comments",
-        "claim: ZhangDT-sky on 2026-10-23: I'd like to work on this issue.",
-        "open PR: https://github.com/repowise-dev/repowise/pull/4732"
-      ],
-      "signals": {
-        "claimed": true,
-        "claimEvidence": "ZhangDT-sky on 2026-10-23: I'd like to work on this issue.",
-        "linkedOpenPr": "https://github.com/repowise-dev/repowise/pull/4732",
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 1931
-      },
-      "repoMeta": {
-        "stars": 8671,
-        "ageDays": 274,
-        "pushDays": 0,
-        "hasContributing": true,
-        "license": "AGPL-3.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/DaviReisVieira/stackport/issues/236",
-      "number": 236,
-      "repo": "DaviReisVieira/stackport",
-      "title": "Bedrock playground follow-ups",
-      "kind": "good-first",
-      "language": "Python",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "ui"
-      ],
-      "comments": 1,
-      "updatedAt": "2026-12-22T09:14:09Z",
-      "amountUsd": null,
-      "trust": 30.5,
-      "solvability": 40,
-      "score": 70.5,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments"
-      ],
-      "reasons": [
-        "202 stars",
-        "CONTRIBUTING.md present",
-        "pushed 17d ago",
         "license MIT",
         "beginner-friendly label",
-        "1 comment(s)",
-        "someone claimed it in comments",
-        "claim: tushargupta539 on 2026-12-22: Hi, can I work on the first item here? If you switch endpoints while an Invoke is still running, the old reply shows up on the new one. I'd…"
+        "no comments yet"
       ],
       "signals": {
-        "claimed": true,
-        "claimEvidence": "tushargupta539 on 2026-12-22: Hi, can I work on the first item here? If you switch endpoints while an Invoke is still running, the old reply shows up on the new one. I'd…",
+        "claimed": false,
+        "claimEvidence": null,
         "linkedOpenPr": null,
         "aiPolicy": null,
         "hasRepro": false,
         "hasCodeBlock": false,
         "freshDays": 0,
-        "bodyLength": 1213
+        "bodyLength": 265
       },
       "repoMeta": {
-        "stars": 202,
-        "ageDays": 260,
-        "pushDays": 17,
+        "stars": 11897,
+        "ageDays": 4679,
+        "pushDays": 0,
         "hasContributing": true,
         "license": "MIT"
       },
       "plan": null
-    }
-  ],
-  "bounties": [
+    },
     {
-      "url": "https://github.com/NoFxAiOS/nofx/issues/1669",
-      "number": 1669,
-      "repo": "NoFxAiOS/nofx",
-      "title": "[BOUNTY Proposal] Prevent unintended CloseAll on invalid/zero box data in detectBoxBreakout ($50)",
-      "kind": "bounty",
-      "language": "Go",
-      "labels": [],
-      "comments": 4,
-      "updatedAt": "2026-12-22T08:42:19Z",
-      "amountUsd": 50,
-      "trust": 91.4,
-      "solvability": 0,
-      "score": 91.7,
+      "url": "https://github.com/neomjs/neo/issues/24637",
+      "number": 24637,
+      "repo": "neomjs/neo",
+      "title": "A circle loses its icons when it moves into another window",
+      "kind": "good-first",
+      "language": "JavaScript",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "ai"
+      ],
+      "comments": 0,
+      "updatedAt": "2026-12-23T08:50:06Z",
+      "amountUsd": null,
+      "trust": 79.9,
+      "solvability": 58,
+      "score": 137.9,
       "solveReady": false,
       "blockers": [
         "existing-open-pr"
       ],
       "reasons": [
-        "13,464 stars",
+        "3,358 stars",
         "CONTRIBUTING.md present",
-        "pushed 4d ago",
-        "license AGPL-3.0",
+        "pushed 0d ago",
+        "license MIT",
+        "beginner-friendly label",
+        "bug label",
+        "body has reproduction/clarity signals",
+        "no comments yet",
         "open PR already linked",
-        "open PR: https://github.com/NoFxAiOS/nofx/pull/1670"
+        "open PR: https://github.com/neomjs/neo/pull/24638"
       ],
       "signals": {
         "claimed": false,
         "claimEvidence": null,
-        "linkedOpenPr": "https://github.com/NoFxAiOS/nofx/pull/1670",
+        "linkedOpenPr": "https://github.com/neomjs/neo/pull/24638",
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 2930
+      },
+      "repoMeta": {
+        "stars": 3358,
+        "ageDays": 2599,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "MIT"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/wuisabel-gif/MemWhale/issues/951",
+      "number": 951,
+      "repo": "wuisabel-gif/MemWhale",
+      "title": "test(github): verify literal offline searches for underscores and percent signs",
+      "kind": "good-first",
+      "language": "Rust",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 2,
+      "updatedAt": "2026-12-23T08:54:12Z",
+      "amountUsd": null,
+      "trust": 36.6,
+      "solvability": 96,
+      "score": 132.6,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "213 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license MIT",
+        "beginner-friendly label",
+        "testing label",
+        "body has reproduction/clarity signals",
+        "2 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 483
+      },
+      "repoMeta": {
+        "stars": 213,
+        "ageDays": 188,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "MIT"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/opengovsg/FormSG/issues/10941",
+      "number": 10941,
+      "repo": "opengovsg/FormSG",
+      "title": "feat(i18n): extract text from the Required toggle in field editors",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-23T08:50:11Z",
+      "amountUsd": null,
+      "trust": 39.4,
+      "solvability": 86,
+      "score": 125.4,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "375 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "beginner-friendly label",
+        "body has reproduction/clarity signals",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": true,
+        "hasCodeBlock": true,
+        "freshDays": 0,
+        "bodyLength": 849
+      },
+      "repoMeta": {
+        "stars": 375,
+        "ageDays": 2333,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/Aletheore/Aletheore/issues/2086",
+      "number": 2086,
+      "repo": "Aletheore/Aletheore",
+      "title": "Semgrep: report Go request data converted to template.URL",
+      "kind": "good-first",
+      "language": "Python",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-23T08:54:06Z",
+      "amountUsd": null,
+      "trust": 49.7,
+      "solvability": 68,
+      "score": 117.7,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "766 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license AGPL-3.0",
+        "beginner-friendly label",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
         "aiPolicy": null,
         "hasRepro": false,
         "hasCodeBlock": false,
         "freshDays": 0,
-        "bodyLength": 2522
+        "bodyLength": 1210
       },
       "repoMeta": {
-        "stars": 13464,
-        "ageDays": 420,
-        "pushDays": 4,
+        "stars": 766,
+        "ageDays": 162,
+        "pushDays": 0,
         "hasContributing": true,
         "license": "AGPL-3.0"
       },
       "plan": null
     },
+    {
+      "url": "https://github.com/yagobski/agentleak/issues/120",
+      "number": 120,
+      "repo": "yagobski/agentleak",
+      "title": "Recognise the Finnish personal identity code",
+      "kind": "good-first",
+      "language": "Python",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 2,
+      "updatedAt": "2026-12-23T08:52:06Z",
+      "amountUsd": null,
+      "trust": 42.3,
+      "solvability": 66,
+      "score": 108.3,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "414 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license MIT",
+        "beginner-friendly label",
+        "2 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1025
+      },
+      "repoMeta": {
+        "stars": 414,
+        "ageDays": 185,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "MIT"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/yagobski/agentleak/issues/121",
+      "number": 121,
+      "repo": "yagobski/agentleak",
+      "title": "Recognise the Norwegian national identity number",
+      "kind": "good-first",
+      "language": "Python",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-23T08:48:37Z",
+      "amountUsd": null,
+      "trust": 42.3,
+      "solvability": 66,
+      "score": 108.3,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "414 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "license MIT",
+        "beginner-friendly label",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1015
+      },
+      "repoMeta": {
+        "stars": 414,
+        "ageDays": 185,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": "MIT"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/opengovsg/FormSG/issues/10940",
+      "number": 10940,
+      "repo": "opengovsg/FormSG",
+      "title": "feat(i18n): extract text from shared validation errors",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-23T08:50:10Z",
+      "amountUsd": null,
+      "trust": 39.4,
+      "solvability": 66,
+      "score": 105.4,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "375 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "beginner-friendly label",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1824
+      },
+      "repoMeta": {
+        "stars": 375,
+        "ageDays": 2333,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/opengovsg/FormSG/issues/10942",
+      "number": 10942,
+      "repo": "opengovsg/FormSG",
+      "title": "feat(i18n): extract text from the unsaved changes modal",
+      "kind": "good-first",
+      "language": "TypeScript",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 1,
+      "updatedAt": "2026-12-23T08:50:13Z",
+      "amountUsd": null,
+      "trust": 39.4,
+      "solvability": 66,
+      "score": 105.4,
+      "solveReady": true,
+      "blockers": [],
+      "reasons": [
+        "375 stars",
+        "CONTRIBUTING.md present",
+        "pushed 0d ago",
+        "beginner-friendly label",
+        "1 comment(s)"
+      ],
+      "signals": {
+        "claimed": false,
+        "claimEvidence": null,
+        "linkedOpenPr": null,
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1366
+      },
+      "repoMeta": {
+        "stars": 375,
+        "ageDays": 2333,
+        "pushDays": 0,
+        "hasContributing": true,
+        "license": null
+      },
+      "plan": null
+    }
+  ],
+  "bounties": [
     {
       "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
       "number": 2281,
@@ -449,7 +601,7 @@
         "ai-policy-detected"
       ],
       "reasons": [
-        "33,888 stars",
+        "33,900 stars",
         "CONTRIBUTING.md present",
         "pushed 0d ago",
         "bounty label",
@@ -468,12 +620,12 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 1,
+        "freshDays": 2,
         "bodyLength": 321
       },
       "repoMeta": {
-        "stars": 33888,
-        "ageDays": 1335,
+        "stars": 33900,
+        "ageDays": 1336,
         "pushDays": 0,
         "hasContributing": true,
         "license": null
@@ -493,9 +645,9 @@
       "comments": 117,
       "updatedAt": "2026-12-17T13:23:59Z",
       "amountUsd": null,
-      "trust": 87,
+      "trust": 86.7,
       "solvability": 0,
-      "score": 87,
+      "score": 86.7,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
@@ -503,9 +655,9 @@
         "ai-policy-detected"
       ],
       "reasons": [
-        "9,401 stars",
+        "9,403 stars",
         "CONTRIBUTING.md present",
-        "pushed 11d ago",
+        "pushed 12d ago",
         "bounty label",
         "117 comments (high competition)",
         "open PR already linked",
@@ -522,171 +674,113 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 4,
+        "freshDays": 5,
         "bodyLength": 225
       },
       "repoMeta": {
-        "stars": 9401,
-        "ageDays": 2314,
-        "pushDays": 11,
+        "stars": 9403,
+        "ageDays": 2315,
+        "pushDays": 12,
         "hasContributing": true,
         "license": null
       },
       "plan": null
     },
     {
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1524",
-      "number": 1524,
-      "repo": "Scottcjn/rustchain-bounties",
-      "title": "[BOUNTY: 5-50 RTC] Beacon Atlas — Build, Join, and Interact in the 3D Agent World",
+      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
+      "number": 1483,
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "title": "[BOUNTY] Suggestion #1384",
       "kind": "bounty",
-      "language": "Python",
+      "language": "DM",
       "labels": [
-        "help wanted",
-        "good first issue",
         "bounty"
       ],
-      "comments": 44,
-      "updatedAt": "2026-12-21T23:51:01Z",
+      "comments": 1,
+      "updatedAt": "2026-12-23T03:41:22Z",
       "amountUsd": null,
-      "trust": 36.7,
-      "solvability": 49,
-      "score": 85.7,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments"
-      ],
+      "trust": 30.1,
+      "solvability": 46,
+      "score": 76.1,
+      "solveReady": true,
+      "blockers": [],
       "reasons": [
-        "280 stars",
+        "65 stars",
         "CONTRIBUTING.md present",
-        "pushed 6d ago",
+        "pushed 0d ago",
         "license AGPL-3.0",
-        "beginner-friendly label",
         "bounty label",
-        "body has reproduction/clarity signals",
-        "44 comments (high competition)",
-        "someone claimed it in comments",
-        "claim: gent33112-wq on 2026-03-09: 👋 Hi! Interested in this bounty. I can work on Track A (Beacon registration) and potentially some Track B visual upgrades. Will start work…"
+        "1 comment(s)"
       ],
       "signals": {
-        "claimed": true,
-        "claimEvidence": "gent33112-wq on 2026-03-09: 👋 Hi! Interested in this bounty. I can work on Track A (Beacon registration) and potentially some Track B visual upgrades. Will start work…",
+        "claimed": false,
+        "claimEvidence": null,
         "linkedOpenPr": null,
         "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
+        "hasRepro": false,
+        "hasCodeBlock": false,
         "freshDays": 0,
-        "bodyLength": 4123
+        "bodyLength": 705
       },
       "repoMeta": {
-        "stars": 280,
-        "ageDays": 323,
-        "pushDays": 6,
+        "stars": 65,
+        "ageDays": 933,
+        "pushDays": 0,
         "hasContributing": true,
         "license": "AGPL-3.0"
       },
       "plan": null
     },
     {
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/1102",
-      "number": 1102,
-      "repo": "Scottcjn/rustchain-bounties",
-      "title": "[EASY BOUNTY: 2-3 RTC] Find and Report a BoTTube Bug",
+      "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
+      "number": 294,
+      "repo": "HiveForensics-AI/knolo-core",
+      "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
       "kind": "bounty",
-      "language": "Python",
+      "language": "JavaScript",
       "labels": [
-        "bounty",
-        "easy",
-        "bottube"
+        "enhancement",
+        "challenge"
       ],
-      "comments": 373,
-      "updatedAt": "2026-12-21T21:30:53Z",
-      "amountUsd": null,
-      "trust": 36.7,
-      "solvability": 25,
-      "score": 61.7,
+      "comments": 364,
+      "updatedAt": "2026-12-23T08:43:54Z",
+      "amountUsd": 1000,
+      "trust": 58.9,
+      "solvability": 0,
+      "score": 65.6,
       "solveReady": false,
       "blockers": [
-        "claimed-in-comments"
+        "claimed-in-comments",
+        "existing-open-pr"
       ],
       "reasons": [
-        "280 stars",
+        "1,359 stars",
         "CONTRIBUTING.md present",
-        "pushed 6d ago",
-        "license AGPL-3.0",
-        "bounty label",
+        "pushed 0d ago",
+        "license Apache-2.0",
         "body has reproduction/clarity signals",
-        "373 comments (high competition)",
+        "364 comments (high competition)",
+        "open PR already linked",
         "someone claimed it in comments",
-        "claim: jujujuda on 2026-03-07: I'd like to work on this! Let me analyze and implement."
+        "claim: ciperx on 2026-12-13: ### Lane 3 — reusable open pack (agent payment rails) **Repo:** https://github.com/ciperx/knolo-pack-agent-rails (Apache-2.0, 7 documents, …",
+        "open PR: https://github.com/HiveForensics-AI/knolo-core/pull/314"
       ],
       "signals": {
         "claimed": true,
-        "claimEvidence": "jujujuda on 2026-03-07: I'd like to work on this! Let me analyze and implement.",
-        "linkedOpenPr": null,
+        "claimEvidence": "ciperx on 2026-12-13: ### Lane 3 — reusable open pack (agent payment rails) **Repo:** https://github.com/ciperx/knolo-pack-agent-rails (Apache-2.0, 7 documents, …",
+        "linkedOpenPr": "https://github.com/HiveForensics-AI/knolo-core/pull/314",
         "aiPolicy": null,
         "hasRepro": true,
         "hasCodeBlock": true,
         "freshDays": 0,
-        "bodyLength": 996
+        "bodyLength": 8794
       },
       "repoMeta": {
-        "stars": 280,
-        "ageDays": 323,
-        "pushDays": 6,
+        "stars": 1359,
+        "ageDays": 485,
+        "pushDays": 0,
         "hasContributing": true,
-        "license": "AGPL-3.0"
-      },
-      "plan": null
-    },
-    {
-      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/2180",
-      "number": 2180,
-      "repo": "Scottcjn/rustchain-bounties",
-      "title": "[BOUNTY: 5 RTC] Create a YouTube or BoTTube video tutorial about any Elyan Labs project",
-      "kind": "bounty",
-      "language": "Python",
-      "labels": [
-        "bounty",
-        "distribution"
-      ],
-      "comments": 367,
-      "updatedAt": "2026-12-22T00:05:14Z",
-      "amountUsd": null,
-      "trust": 36.7,
-      "solvability": 25,
-      "score": 61.7,
-      "solveReady": false,
-      "blockers": [
-        "claimed-in-comments"
-      ],
-      "reasons": [
-        "280 stars",
-        "CONTRIBUTING.md present",
-        "pushed 6d ago",
-        "license AGPL-3.0",
-        "bounty label",
-        "body has reproduction/clarity signals",
-        "367 comments (high competition)",
-        "someone claimed it in comments",
-        "claim: adittq on 2026-03-17: /apply I'm interested in working on this bounty. **My approach:** 1. Review the requirements thoroughly 2. Implement a high-quality solutio…"
-      ],
-      "signals": {
-        "claimed": true,
-        "claimEvidence": "adittq on 2026-03-17: /apply I'm interested in working on this bounty. **My approach:** 1. Review the requirements thoroughly 2. Implement a high-quality solutio…",
-        "linkedOpenPr": null,
-        "aiPolicy": null,
-        "hasRepro": true,
-        "hasCodeBlock": true,
-        "freshDays": 0,
-        "bodyLength": 1454
-      },
-      "repoMeta": {
-        "stars": 280,
-        "ageDays": 323,
-        "pushDays": 6,
-        "hasContributing": true,
-        "license": "AGPL-3.0"
+        "license": "Apache-2.0"
       },
       "plan": null
     },
@@ -709,9 +803,9 @@
       "comments": 493,
       "updatedAt": "2026-12-21T05:52:28Z",
       "amountUsd": 780,
-      "trust": 31.7,
+      "trust": 31.3,
       "solvability": 0,
-      "score": 36.9,
+      "score": 36.5,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
@@ -721,7 +815,7 @@
       "reasons": [
         "348 stars",
         "CONTRIBUTING.md present",
-        "pushed 21d ago",
+        "pushed 22d ago",
         "beginner-friendly label",
         "bug label",
         "bounty label",
@@ -740,15 +834,119 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 1,
+        "freshDays": 2,
         "bodyLength": 456
       },
       "repoMeta": {
         "stars": 348,
-        "ageDays": 219,
-        "pushDays": 21,
+        "ageDays": 220,
+        "pushDays": 22,
         "hasContributing": true,
         "license": null
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/13224",
+      "number": 13224,
+      "repo": "Scottcjn/rustchain-bounties",
+      "title": "[BOUNTY: up to 17 RTC · 67 RTC pool] Tear apart RIP-0301 — paid design critique",
+      "kind": "bounty",
+      "language": "Python",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 41,
+      "updatedAt": "2026-12-23T06:12:42Z",
+      "amountUsd": null,
+      "trust": 36.4,
+      "solvability": 0,
+      "score": 36.4,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "280 stars",
+        "CONTRIBUTING.md present",
+        "pushed 7d ago",
+        "license AGPL-3.0",
+        "bounty label",
+        "41 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "claim: zqleslie on 2026-06-06: Claiming this bounty — design critique posted on RIP-0301 (BoTTube #1309): https://github.com/Scottcjn/bottube/issues/1309#issuecomment-463…",
+        "open PR: https://github.com/Scottcjn/rustchain-bounties/pull/17222"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "zqleslie on 2026-06-06: Claiming this bounty — design critique posted on RIP-0301 (BoTTube #1309): https://github.com/Scottcjn/bottube/issues/1309#issuecomment-463…",
+        "linkedOpenPr": "https://github.com/Scottcjn/rustchain-bounties/pull/17222",
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1854
+      },
+      "repoMeta": {
+        "stars": 280,
+        "ageDays": 324,
+        "pushDays": 7,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
+      },
+      "plan": null
+    },
+    {
+      "url": "https://github.com/Scottcjn/rustchain-bounties/issues/16472",
+      "number": 16472,
+      "repo": "Scottcjn/rustchain-bounties",
+      "title": "[BOUNTY: 20 RTC] BoTTube CI jobs hang to a 15-minute timeout and blame the contributor",
+      "kind": "bounty",
+      "language": "Python",
+      "labels": [
+        "bounty"
+      ],
+      "comments": 56,
+      "updatedAt": "2026-12-23T06:18:31Z",
+      "amountUsd": null,
+      "trust": 36.4,
+      "solvability": 0,
+      "score": 36.4,
+      "solveReady": false,
+      "blockers": [
+        "claimed-in-comments",
+        "existing-open-pr"
+      ],
+      "reasons": [
+        "280 stars",
+        "CONTRIBUTING.md present",
+        "pushed 7d ago",
+        "license AGPL-3.0",
+        "bounty label",
+        "56 comments (high competition)",
+        "open PR already linked",
+        "someone claimed it in comments",
+        "claim: waterWang on 2026-08-10: /assign I will investigate the CI job timeout issue. The root cause appears to be: - No per-step `timeout-minutes` on any CI job, so a hang…",
+        "open PR: https://github.com/satoshinakamoto666666/Rustchain/pull/11"
+      ],
+      "signals": {
+        "claimed": true,
+        "claimEvidence": "waterWang on 2026-08-10: /assign I will investigate the CI job timeout issue. The root cause appears to be: - No per-step `timeout-minutes` on any CI job, so a hang…",
+        "linkedOpenPr": "https://github.com/satoshinakamoto666666/Rustchain/pull/11",
+        "aiPolicy": null,
+        "hasRepro": false,
+        "hasCodeBlock": false,
+        "freshDays": 0,
+        "bodyLength": 1397
+      },
+      "repoMeta": {
+        "stars": 280,
+        "ageDays": 324,
+        "pushDays": 7,
+        "hasContributing": true,
+        "license": "AGPL-3.0"
       },
       "plan": null
     },
@@ -773,9 +971,9 @@
       "comments": 1450,
       "updatedAt": "2026-12-15T07:22:11Z",
       "amountUsd": 700,
-      "trust": 31.7,
+      "trust": 31.3,
       "solvability": 0,
-      "score": 36.4,
+      "score": 36,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
@@ -785,7 +983,7 @@
       "reasons": [
         "348 stars",
         "CONTRIBUTING.md present",
-        "pushed 21d ago",
+        "pushed 22d ago",
         "beginner-friendly label",
         "documentation/typo label",
         "bug label",
@@ -805,13 +1003,13 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 7,
+        "freshDays": 8,
         "bodyLength": 820
       },
       "repoMeta": {
         "stars": 348,
-        "ageDays": 219,
-        "pushDays": 21,
+        "ageDays": 220,
+        "pushDays": 22,
         "hasContributing": true,
         "license": null
       },
@@ -837,9 +1035,9 @@
       "comments": 7,
       "updatedAt": "2026-12-20T13:58:18Z",
       "amountUsd": 430,
-      "trust": 31.7,
+      "trust": 31.3,
       "solvability": 0,
-      "score": 34.6,
+      "score": 34.2,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
@@ -848,7 +1046,7 @@
       "reasons": [
         "348 stars",
         "CONTRIBUTING.md present",
-        "pushed 21d ago",
+        "pushed 22d ago",
         "beginner-friendly label",
         "bug label",
         "bounty label",
@@ -864,13 +1062,13 @@
         "aiPolicy": null,
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 1,
+        "freshDays": 2,
         "bodyLength": 175
       },
       "repoMeta": {
         "stars": 348,
-        "ageDays": 219,
-        "pushDays": 21,
+        "ageDays": 220,
+        "pushDays": 22,
         "hasContributing": true,
         "license": null
       },
@@ -894,9 +1092,9 @@
       "comments": 63,
       "updatedAt": "2026-12-18T19:28:02Z",
       "amountUsd": 900,
-      "trust": 23.7,
+      "trust": 23.3,
       "solvability": 0,
-      "score": 29.7,
+      "score": 29.3,
       "solveReady": false,
       "blockers": [
         "claimed-in-comments",
@@ -906,7 +1104,7 @@
       "reasons": [
         "59 stars",
         "CONTRIBUTING.md present",
-        "pushed 18d ago",
+        "pushed 19d ago",
         "license Apache-2.0",
         "beginner-friendly label",
         "bounty label",
@@ -925,13 +1123,13 @@
         "aiPolicy": "lp avoid potential rework - Low quality AI PRs will not receive review and will be closed - Do not ask to be assigned unless you'",
         "hasRepro": false,
         "hasCodeBlock": false,
-        "freshDays": 3,
+        "freshDays": 4,
         "bodyLength": 1992
       },
       "repoMeta": {
         "stars": 59,
-        "ageDays": 223,
-        "pushDays": 18,
+        "ageDays": 224,
+        "pushDays": 19,
         "hasContributing": true,
         "license": "Apache-2.0"
       },
