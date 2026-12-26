@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-25T09:17:39.957Z_
+_Updated 2026-12-26T08:52:31.926Z_
 
 12 approachable issues and 10 bounties. "ready" means no blockers were detected and the solvability score passed the threshold; always verify manually and respect each project's rules.
 
@@ -10,18 +10,18 @@ Active, established repos; unassigned; low competition.
 
 | # | Repo | Issue | Lang | Stars | Comments | Solvability | Status | Plan | Updated |
 |---|------|-------|------|-------|----------|-------------|--------|------|---------|
-| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍶 Add new Wallpaper URL #27 (good-…](https://github.com/lingdojo/kana-dojo/issues/36256) | TypeScript | 4,049 | 1 | 100 | ready | - | 2026-12-25 |
-| 2 | code-charity/youtube | [🐞"Show time remaining with reference to playback speed" not working …](https://github.com/code-charity/youtube/issues/4593) | JavaScript | 4,741 | 0 | 95 | ready | - | 2026-12-25 |
-| 3 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🏯 Add new False Friend Pair 793 (g…](https://github.com/lingdojo/kana-dojo/issues/36275) | TypeScript | 4,049 | 0 | 95 | ready | - | 2026-12-25 |
-| 4 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍚 Add new Japanese Idiom 372 (good…](https://github.com/lingdojo/kana-dojo/issues/36213) | TypeScript | 4,049 | 1 | 90 | ready | - | 2026-12-24 |
-| 5 | mxsm/rocketmq-rust | [[Doc📝] Clarify what send_check_message success means for the default…](https://github.com/mxsm/rocketmq-rust/issues/15954) | Rust | 1,600 | 0 | 100 | ready | - | 2026-12-25 |
-| 6 | mxsm/rocketmq-rust | [[Doc📝] Correct the failure conditions and cursor behavior in LocalIn…](https://github.com/mxsm/rocketmq-rust/issues/15955) | Rust | 1,600 | 0 | 100 | ready | - | 2026-12-25 |
-| 7 | code-charity/youtube | [🐞Opening playlist in fullscreen not working anymore](https://github.com/code-charity/youtube/issues/4579) | JavaScript | 4,741 | 2 | 62 | blocked: claimed-in-comments | - | 2026-12-25 |
-| 8 | apache/hudi-rs | [Partial upsert can store a row in the wrong partition when its key is…](https://github.com/apache/hudi-rs/issues/1506) | Rust | 288 | 0 | 100 | ready | - | 2026-12-25 |
-| 9 | wimpysworld/deb-get | [App Request: OpenSnitch: Confidential Informant Edition](https://github.com/wimpysworld/deb-get/issues/2305) | Shell | 1,814 | 0 | 71 | ready | - | 2026-12-25 |
-| 10 | stacklok/toolhive | [Telemetry: optional, default-off authenticated-user attribution (user…](https://github.com/stacklok/toolhive/issues/5455) | Go | 2,410 | 4 | 35 | blocked: claimed-in-comments | - | 2026-12-25 |
-| 11 | SciML/SciMLBase.jl | [Test combined state-indexing and residual cotangent accumulation](https://github.com/SciML/SciMLBase.jl/issues/1747) | Julia | 180 | 2 | 70 | ready | - | 2026-12-25 |
-| 12 | ONEARMY/community-platform | [[UI migration] ContentStatistics](https://github.com/ONEARMY/community-platform/issues/5202) | TypeScript | 1,418 | 1 | 42 | blocked: claimed-in-comments | - | 2026-12-25 |
+| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🦑 Add new Community Note Line #26 …](https://github.com/lingdojo/kana-dojo/issues/36337) | TypeScript | 4,052 | 1 | 100 | ready | - | 2026-12-26 |
+| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🦊 Add new Theme: Tsukimi Night (go…](https://github.com/lingdojo/kana-dojo/issues/36258) | TypeScript | 4,052 | 1 | 90 | ready | - | 2026-12-25 |
+| 3 | RunanywhereAI/runanywhere-sdks | [Run the pushStream cancellation tests in CI](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1448) | C++ | 10,360 | 0 | 73 | ready | - | 2026-12-26 |
+| 4 | RunanywhereAI/runanywhere-sdks | [Make the proto adapters' documented failure behavior match the code](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1397) | C++ | 10,360 | 0 | 71 | ready | - | 2026-12-25 |
+| 5 | o3de/o3de | [Only EditorJointComponents in PhysX gem provides `PhysicsJointService…](https://github.com/o3de/o3de/issues/16422) | C++ | 10,042 | 1 | 66 | blocked: claimed-in-comments | - | 2026-12-26 |
+| 6 | Zaneham/Booth | [Triton: tl.zeros and tl.full only take a tuple for the shape](https://github.com/Zaneham/Booth/issues/361) | C | 1,762 | 1 | 88 | ready | - | 2026-12-26 |
+| 7 | LearningCircuit/local-deep-research | [settingsFormButtons() can pass on mobile without saving a setting](https://github.com/LearningCircuit/local-deep-research/issues/11292) | Python | 9,893 | 1 | 48 | blocked: claimed-in-comments | - | 2026-12-26 |
+| 8 | lrvx/lrvx | [Lookahead detector: a slice of future rows is missed when the index h…](https://github.com/lrvx/lrvx/issues/788) | C++ | 234 | 0 | 99 | ready | - | 2026-12-26 |
+| 9 | jenkinsci/gitlab-plugin | [NPE unless branchFilterType is set - Job DSL issue](https://github.com/jenkinsci/gitlab-plugin/issues/870) | Java | 1,444 | 4 | 76 | ready | - | 2026-12-26 |
+| 10 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🏯 Add new False Friend Pair 793 (g…](https://github.com/lingdojo/kana-dojo/issues/36275) | TypeScript | 4,052 | 0 | 50 | blocked: existing-open-pr | - | 2026-12-25 |
+| 11 | apache/lucenenet | [Remaining Documentation Bugs](https://github.com/apache/lucenenet/issues/969) | C# | 2,420 | 1 | 68 | blocked: claimed-in-comments | - | 2026-12-26 |
+| 12 | RunanywhereAI/runanywhere-sdks | [Check seek results and handle empty files in the remaining platform a…](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1386) | C++ | 10,360 | 0 | 34 | blocked: existing-open-pr | - | 2026-12-25 |
 
 ## 2. Bounties
 
@@ -29,16 +29,16 @@ Filtered for basic trust signals. Amounts come from issue text/labels and may be
 
 | # | Amount | Repo | Issue | Stars | Comments | Solvability | Status | Plan | Updated |
 |---|--------|------|-------|-------|----------|-------------|--------|------|---------|
-| 1 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,924 | 225 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-23 |
-| 2 | ? | highlight/highlight | [document sveltekit backend instrumentation](https://github.com/highlight/highlight/issues/8032) | 9,404 | 117 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-17 |
-| 3 | ? | layters/testshop | [SAMv3 implementation issues](https://github.com/layters/testshop/issues/330) | 66 | 7 | 48 | blocked: existing-open-pr | - | 2026-12-25 |
-| 4 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 1,412 | 487 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-25 |
-| 5 | $50 | sybil-solutions/local-ai-registry | [Bounty $50: recipe for Intel Arc B580 12 GB](https://github.com/sybil-solutions/local-ai-registry/issues/216) | 563 | 16 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-24 |
-| 6 | $780 | SecureBananaLabs/bug-bounty | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | 347 | 493 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-21 |
-| 7 | $700 | SecureBananaLabs/bug-bounty | [Low Handing Fruit Automation](https://github.com/SecureBananaLabs/bug-bounty/issues/743) | 347 | 1450 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-15 |
-| 8 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 7 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-20 |
+| 1 | $200 | shanalikhan/code-settings-sync | [Suggestion: Allow upload to repository](https://github.com/shanalikhan/code-settings-sync/issues/413) | 4,092 | 46 | 28.3 | blocked: claimed-in-comments | - | 2026-12-26 |
+| 2 | $100 | firecrawl/firecrawl | [[Bounty Proposal $100] Python example: extract structured product dat…](https://github.com/firecrawl/firecrawl/issues/6660) | 224,115 | 2 | 18.7 | blocked: claimed-in-comments | - | 2026-12-26 |
+| 3 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,936 | 225 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-23 |
+| 4 | $50 | NoFxAiOS/nofx | [[BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN tran…](https://github.com/NoFxAiOS/nofx/issues/1575) | 13,484 | 4 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-26 |
+| 5 | $120 | shanalikhan/code-settings-sync | [Considering disabled extensions](https://github.com/shanalikhan/code-settings-sync/issues/143) | 4,092 | 59 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-26 |
+| 6 | $20 | shanalikhan/code-settings-sync | [Compare Local & Gist Settings \| Show & upload only changes](https://github.com/shanalikhan/code-settings-sync/issues/508) | 4,092 | 20 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-26 |
+| 7 | ? | highlight/highlight | [document sveltekit backend instrumentation](https://github.com/highlight/highlight/issues/8032) | 9,406 | 117 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-17 |
+| 8 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 1,417 | 563 | 0 | blocked: claimed-in-comments, existing-open-pr | - | 2026-12-26 |
 | 9 | $900 | UnsafeLabs/Bounty-Hunters | [[ Crypto ] Fix cross-chain replay attack in CrossChainBridge signatur…](https://github.com/UnsafeLabs/Bounty-Hunters/issues/920) | 59 | 63 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-18 |
-| 10 | $700 | UnsafeLabs/Bounty-Hunters | [[ FastAPI ] Implement standardized pagination with offset and cursor …](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 59 | 26 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-19 |
+| 10 | $780 | SecureBananaLabs/bug-bounty | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | 347 | 493 | 0 | blocked: claimed-in-comments, existing-open-pr, ai-policy-d… | - | 2026-12-21 |
 
 ## Next steps
 
